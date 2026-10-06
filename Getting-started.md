@@ -25,6 +25,7 @@ The window is laid out like the game's inventory: your gear on the left, your in
 | Change an item | Click its tile, then use its card on the right: rarity, power, count, equip, copy, delete, or turn it into another item |
 | Add an item | **+ ADD ITEMS**: any weapon, armor piece, artifact or talisman, with search and a filter. Pick **Unique** rarity to get an item's Unique |
 | Change effects or an enchantment | **Change effects…** on the item's card. See [[Effects and Best for]] |
+| Level a talisman up | **Level up** on the talisman's card raises it a level. A companion's talisman gets **Ready to level up** instead: one XP short, and the game does the rest |
 | Set your hero up in one go | **PRESETS…**. See [[Presets and kits]] |
 | Change emeralds, level and the town | **Stats & town**: click a number and type |
 | See everything in the save | **Advanced** mode shows every value |
