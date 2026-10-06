@@ -16,7 +16,9 @@ The editor finds your saves by itself and opens your hero. Pick another at the t
 
 ## 4. Change things
 
-The window is laid out like the game's inventory.
+The window is laid out like the game's inventory: your gear on the left, your inventory in the middle, and the picked item's card on the right.
+
+![The editor's main window, with a hero's gear, inventory and card](images/inventory.png)
 
 | To do this | Do this |
 |---|---|

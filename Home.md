@@ -43,7 +43,7 @@ The full list of limits is in the README under [What it can't do](https://github
 
 ## In this wiki
 
-[[Getting started]] · [[Effects and Best for]] · [[Presets and kits]] · [[Linux and Mac]] · [[Troubleshooting]] · [[Teach the editor]]
+[[Getting started]] · [[Effects and Best for]] · [[Presets and kits]] · [[Linux and Mac]] · [[Connect an AI assistant]] · [[Troubleshooting]] · [[Teach the editor]] · [[How saves are stored]]
 
 ## More in the README
 

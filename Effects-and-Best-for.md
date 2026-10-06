@@ -16,6 +16,8 @@ One per weapon or armor piece, the same as at the Enchantsmith. The window only 
 
 Pick what you want from the item and the editor puts its picks on, ahead of the effects the item already has:
 
+![The effects window after choosing Best for: Damage](images/effects-best-for.png)
+
 | Goal | What it reaches for |
 |---|---|
 | Damage | Bonuses that always apply, then critical hits and charged shots, then ones that need the right enemy or moment |

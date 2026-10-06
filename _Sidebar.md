@@ -4,11 +4,13 @@
 - [[Getting started]]
 - [[Effects and Best for]]
 - [[Presets and kits]]
+- [[Connect an AI assistant]]
 - [[Linux and Mac]]
 
 **Help**
 - [[Troubleshooting]]
 - [[Teach the editor]]
+- [[How saves are stored]]
 
 **Elsewhere**
 - [Download](https://github.com/IshiakiZ/mcd2-save-editor/releases/latest)
