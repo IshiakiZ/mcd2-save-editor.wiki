@@ -1,0 +1,44 @@
+Everything here is about your **offline** heroes. Online heroes are kept on the game's servers and can't be changed.
+
+## 1. Get the editor
+
+[Download MCD2SaveEditor.zip](https://github.com/IshiakiZ/mcd2-save-editor/releases/latest), unzip it, and open **MCD2SaveEditor.exe** from inside the **MCD2SaveEditor** folder. Leave the .exe in its folder. There is nothing to install.
+
+If Windows says "Windows protected your PC", click **More info → Run anyway**: the .exe isn't code-signed.
+
+## 2. Close the game
+
+The editor won't save while the game is running, so that the two can't write over each other. Let the Xbox app or Steam finish syncing as well.
+
+## 3. Pick your hero
+
+The editor finds your saves by itself and opens your hero. Pick another at the top left. If it finds nothing, see [[Troubleshooting]].
+
+## 4. Change things
+
+The window is laid out like the game's inventory.
+
+| To do this | Do this |
+|---|---|
+| Change an item | Click its tile, then use its card on the right: rarity, power, count, equip, copy, delete, or turn it into another item |
+| Add an item | **+ ADD ITEMS**: any weapon, armor piece, artifact or talisman, with search and a filter. Pick **Unique** rarity to get an item's Unique |
+| Change effects or an enchantment | **Change effects…** on the item's card. See [[Effects and Best for]] |
+| Set your hero up in one go | **PRESETS…**. See [[Presets and kits]] |
+| Change emeralds, level and the town | **Stats & town**: click a number and type |
+| See everything in the save | **Advanced** mode shows every value |
+
+Mistakes show up in red, and the editor stays within what the game allows unless you are in Advanced mode.
+
+## 5. Save
+
+Press **Save to game**. The editor makes a backup first, every time. Then start the game.
+
+If the game, the Xbox app or Steam asks which save to keep, keep **this PC's**: that's the one with your changes.
+
+## If something looks wrong
+
+Close the game and use **Menu → Restore a backup…** to go back to how things were before a save.
+
+## Updating
+
+When the editor opens it asks GitHub whether a newer version is out, and shows an **Update** button if one is. Your backups, pictures and settings live in `%LOCALAPPDATA%\MCD2 Save Editor`, so they stay when the editor's folder is replaced.

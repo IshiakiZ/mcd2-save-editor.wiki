@@ -41,6 +41,10 @@ The full list of limits is in the README under [What it can't do](https://github
 - **Bugs, and the lists Share item IDs makes:** [Issues](https://github.com/IshiakiZ/mcd2-save-editor/issues)
 - **What's new in each version:** [Releases](https://github.com/IshiakiZ/mcd2-save-editor/releases)
 
+## In this wiki
+
+[[Getting started]] · [[Effects and Best for]] · [[Presets and kits]] · [[Linux and Mac]] · [[Troubleshooting]] · [[Teach the editor]]
+
 ## More in the README
 
 [Features](https://github.com/IshiakiZ/mcd2-save-editor#features) · [Let an AI customise your hero](https://github.com/IshiakiZ/mcd2-save-editor#let-an-ai-customise-your-hero-mcp) · [How it works](https://github.com/IshiakiZ/mcd2-save-editor#how-it-works) · [Command line](https://github.com/IshiakiZ/mcd2-save-editor#command-line) · [Credits](https://github.com/IshiakiZ/mcd2-save-editor#credits-and-disclaimer)
