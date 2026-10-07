@@ -36,7 +36,8 @@ If you run the editor from its source (on Linux or a Mac, say), the server is `p
 - Set stats
 - Add, change, equip, copy and delete items
 - Give an item effects and an enchantment, or ask for the editor's own picks for a goal (the same **Best for** as in the effects window)
-- Get a talisman ready to level up
+- Set a talisman's level, or get a companion's talisman ready to level up
+- Add enchantment books: one, or every one your hero is without
 - Apply presets and kits
 
 ## What keeps it safe

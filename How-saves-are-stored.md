@@ -34,6 +34,7 @@ When the editor saves, it does what the game does: the new data gets a new file 
   | `SW.Item.Effect.Upgradable` | A talisman's own effect, in place of the others |
 
   Each effect holds what it is (`SW.Effect.CriticalEdge`), its strength, and the template it was made from, which says the tier (`SW.EffectTemplate.CriticalEdge.II`).
+- **An enchantment book** is an item like any other (`SW.Item.EnchantmentBook.Dynamo`), with no rarity (`SW.Rarity.None`), power -1, no effects and no levels. A hero has one of each, and the Enchantsmith offers the enchantments of the books in the inventory. When the game hands you a book it also files it in its collections and counts it towards an achievement; the editor leaves both alone, so a book it adds counts for neither.
 
 ## What the editor promises
 

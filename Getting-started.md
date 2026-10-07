@@ -26,6 +26,7 @@ The window is laid out like the game's inventory: your gear on the left, your in
 | Add an item | **+ ADD ITEMS**: any weapon, armor piece, artifact or talisman, with search and a filter. Pick **Unique** rarity to get an item's Unique |
 | Change effects or an enchantment | **Change effects…** on the item's card. See [[Effects and Best for]] |
 | Level a talisman up | **Level up** on the talisman's card raises it a level. A companion's talisman gets **Ready to level up** instead: one XP short, and the game does the rest |
+| Get enchantment books | **BOOKS** above your inventory, then **ADD EVERY BOOK**. One at a time: **+ ADD ITEMS**. **DELETE** on a book's card takes one away. With a book in your inventory, the Enchantsmith offers its enchantment |
 | Set your hero up in one go | **PRESETS…**. See [[Presets and kits]] |
 | Change emeralds, level and the town | **Stats & town**: click a number and type |
 | See everything in the save | **Advanced** mode shows every value |
