@@ -22,7 +22,7 @@ On **Linux** (Steam through Proton, Flatpak and Snap Steam included), download t
 | **Add items** | Any weapon, armor piece, artifact or talisman in the game, and the Uniques, which come with the effect of their own |
 | **Effects and enchantments** | **Change effects…** on an item's card: pick its effects and an enchantment yourself, or let **Best for** pick for damage, survival, mobility, loot, artifacts and souls, or companions |
 | **Talismans** | See a talisman's level and raise it with **Level up**, saved exactly as the game saves a level-up |
-| **Enchantment books** | The **Books** tab shows the books your hero carries. **Add every book** gives it all 31 the editor knows (of the game's 32), and the Enchantsmith then offers their enchantments |
+| **Enchantment books** | The **Books** tab shows the books your hero carries. **Add every book** gives it all 32 of the game's books, and the Enchantsmith then offers their enchantments |
 | **Presets** | Goals (Most money, Most XP, Best loot and more), the most powerful gear, and six complete kits |
 | **Advanced mode** | Every value in the save, for people who want it |
 
