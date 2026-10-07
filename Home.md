@@ -24,6 +24,7 @@ On **Linux** (Steam through Proton, Flatpak and Snap Steam included), download t
 | **Talismans** | See a talisman's level and raise it with **Level up**, saved exactly as the game saves a level-up |
 | **Enchantment books** | The **Books** tab shows the books your hero carries. **Add every book** gives it all 32 of the game's books, and the Enchantsmith then offers their enchantments |
 | **Presets** | Goals (Most money, Most XP, Best loot and more), the most powerful gear, and six complete kits |
+| **Two looks** | **Menu → Look** switches between **Original**, the look it opens in, and **Liquid Glass**, with rounded glass panels and buttons. The editor remembers your choice |
 | **Advanced mode** | Every value in the save, for people who want it |
 
 ## Good to know

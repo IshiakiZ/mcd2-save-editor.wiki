@@ -20,6 +20,10 @@ The window is laid out like the game's inventory: your gear on the left, your in
 
 ![The editor's main window, with a hero's gear, inventory and card](images/inventory.png)
 
+**Menu → Look → Liquid Glass** shows the same window with rounded glass panels and buttons, and **Original** brings this look back. The editor remembers which you picked.
+
+![The same window in the Liquid Glass look](images/inventory-glass.png)
+
 | To do this | Do this |
 |---|---|
 | Change an item | Click its tile, then use its card on the right: rarity, power, count, equip, copy, delete, or turn it into another item |
