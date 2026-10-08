@@ -98,6 +98,8 @@ Beside it is how far the hero has got: the story quests, every quest and its ste
 
 What it records puts more on the world map: where a station, a cutscene or a chest turned up. **Show the map** opens the map from there. It only reads your saves, and everything it writes stays on your PC.
 
+**Share this recording…** shows what a recording found, as it can be sent on: no date, no time of day, nothing of where your saves are. It opens a GitHub issue with it or copies it, if you choose to. The recording itself, which holds your whole hero save, stays where it is. See [[Teach the editor]].
+
 ## Launch game
 
 A button next to **Save to game** starts Minecraft Dungeons II, the Xbox app's copy or Steam's, whichever your saves belong to. With unsaved changes it asks first, since the editor can't save while the game runs.

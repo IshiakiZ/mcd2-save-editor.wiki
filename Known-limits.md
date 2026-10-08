@@ -54,16 +54,16 @@ Four names were settled in the game itself: the enchantments a save calls Blowba
 
 ## Effects and enchantments: only the ones seen in a save
 
-The game keeps its list of effects in its encrypted files, so the editor learns how each one is saved from real saves: 60 gear effects and 22 enchantments so far, plus whatever is on your own items.
+The game keeps its list of effects in its encrypted files, so the editor learns how each one is saved from real saves: 60 gear effects and 23 enchantments so far, plus whatever is on your own items.
 
 The enchantments, by tier:
 
 - every tier: Ancient Alchemy
 - tiers I and III: Healing Smite, Piercing and Health Synergy
 - tiers II and III: Ender Quiver and Somersault
-- tier III: Chain Reaction, Thundering, Fire Aspect, Poison Fog, Gravity Pulse, Springload, Swirling, Barrier Brew, Artifact Amplifier, Cow Stampede, Crash Landing, Dynamo, Ender Mines, Lightning Surge, Power Amplifier and Soul Blast
+- tier III: Chain Reaction, Thundering, Fire Aspect, Poison Fog, Gravity Pulse, Springload, Swirling, Barrier Brew, Artifact Amplifier, Cow Stampede, Crash Landing, Dynamo, Ender Mines, Lightning Surge, Power Amplifier, Soul Blast, and the one a save calls Multi Potion
 
-The editor knows what the game calls all 60 effects, and the game's own numbers for them are published (MetaBot's table), so it also offers the tiers nobody has sent yet; it marks those as not seen and asks before adding one.
+The editor knows what the game calls all 60 effects, and the game's own numbers for them are published (MetaBot's table), so it also offers the tiers nobody has sent yet (18 of the 180 by now); it marks those as not seen and asks before adding one.
 
 An enchantment's saved strength isn't the number the game shows, so each tier of each enchantment has to be seen once: enchant one item with it in the game and the editor can put it on any other, and **Share item IDs…** sends it on for everyone. For some enchantments even that number isn't fixed: two players' saves hold Power Amplifier at tier III with two different numbers, and the editor writes the first it saw. Thundering at tier III has been saved with two numbers as well, 0.264703 and 0.5; there the editor writes 0.5, which is also the game's published number for the tier.
 
@@ -71,17 +71,17 @@ The effects the game rolls and the enchantment are what you can change. Nobody h
 
 ## The Soulstorm Enhanced tag
 
-It can't be put on an item yet. Gear from Soul Storm reward chests carries one effect more than its rarity usually gets, and that much the editor can already do: **Change effects…** lets you give an item the extra one.
+It can't be put on an item yet, but how the game saves it has very likely turned up. Gear from Soul Storm reward chests carries one effect more than its rarity usually gets, and that much the editor can already do: **Change effects…** lets you give an item the extra one.
 
-The tag the game shows on such a piece is another matter: pieces given the extra effect that way show no tag in the game, so the effect alone isn't what the game goes by. The game's readable script files have a check for it (`IsSoulStormGearItem`) and nothing about where it's kept, and no save the editor has seen holds a piece with it: the only mark on any item in them is the one for an item you haven't looked at.
+The tag the game shows on such a piece is another matter: pieces given the extra effect that way show no tag in the game, so the effect alone isn't what the game goes by. The game's readable script files have a check for it (`IsSoulStormGearItem`) and nothing about where it's kept. For a long time no save the editor had seen held a piece with it: the only mark on any item in them was the one for an item you haven't looked at.
 
-So **Share item IDs…** also lists any item saved with a mark or a field the editor has never met, whole, as the save holds it (less its pickup time and random seed; a number, a yes or no or one of the game's own names is passed on from a field it doesn't know, and any other text there is left out). A list from a save with a Soul Storm piece will show how the tag is saved, and then the editor can write it.
+So **Share item IDs…** also lists any item saved with a mark or a field the editor has never met, whole, as the save holds it (less its pickup time and random seed; a number, a yes or no or one of the game's own names is passed on from a field it doesn't know, and any other text there is left out). That is how it turned up: a player's list holds a Special Giant Club saved with the mark `SW.Item.Property.StorminatorReward`, and with three rolled effects where a Special gets two. The editor will write that mark once someone has said the game shows Soulstorm Enhanced on such an item.
 
 ## The world is learned from saves too
 
-The game's quests, doors, minecart stations and regions are in its encrypted files, so the editor keeps a list of the world the way it keeps one of items: from saves. It starts with what the developer's own hero has seen, which is early in the story: 15 quests with their 318 steps, 35 doors, 5 of the 19 minecart stations, 5 regions.
+The game's quests, doors, minecart stations and regions are in its encrypted files, so the editor keeps a list of the world the way it keeps one of items: from saves. It started with what the developer's own hero had seen, early in the story. A player's list from a hero at level 80 has since taken it to 43 quests with their 900 steps, 194 doors, 21 minecart stations and 23 regions.
 
-A hero further along shows the rest, so **Share item IDs…** adds, under the items, what your saves show of the world that the list doesn't have: each new quest with its steps and how they stand, each new door with its place, new minecart stations, regions (with the save's picture of the fog over one that's new, so the editor can work out how it lies), cutscenes, areas, achievements and puzzle pieces such as a cleared roadblock. If you've made play recordings it adds where they saw chests opened and where stations and cutscenes turned up.
+A hero that has been somewhere else shows more, so **Share item IDs…** adds, under the items, what your saves show of the world that the list doesn't have: each new quest with its steps and how they stand, each new door with its place, new minecart stations, regions (with the save's picture of the fog over one that's new, so the editor can work out how it lies), cutscenes, areas, achievements and puzzle pieces such as a cleared roadblock. If you've made play recordings it adds where they saw chests opened and where stations and cutscenes turned up.
 
 All of it is in the game's own names and numbers: no hero's ID or name, nothing from your inventory beyond the items' part, nothing about when you played. You see every line before anything is sent, and a tick box under the list leaves the world out.
 
@@ -97,8 +97,9 @@ What they can say is what a save gives away:
 - A minecart station, a cutscene or a chest is placed by the ground whose fog had just cleared when it turned up: around there, within a few squares, or in a place you went into from there.
 - Chests are counted by the game's own count of chests opened; a save doesn't say which chest it was.
 - What the game calls an area, a minecart station and a quest, and how many dungeon and rift spots an area has, come from MetaBot's map. The game opens only a few of those spots at a time, so the list of what you may have missed says how many you've found, not that the rest are waiting.
+- The game has more minecart stations than the nineteen that map marks: saves have shown eight it doesn't (in the Carapace, the meadows and Frozen Highlands). So the count says "of at least", and nothing readable gives the game's total.
 
-A recording holds every version of your hero save the game wrote while it ran, so treat the recordings folder like the backups folder: it's yours, and not for posting whole.
+A recording holds every version of your hero save the game wrote while it ran, so treat the recordings folder like the backups folder: it's yours, and not for posting whole. What can be sent is the copy **Share this recording…** shows: see [[Teach the editor]].
 
 **Changing how far a hero has got isn't something the editor does yet:** a save lists only the quests its hero has met, so the later ones have to come from saves of heroes further along, and nobody has tried what the game does with a quest marked done by hand.
 

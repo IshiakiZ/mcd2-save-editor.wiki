@@ -14,6 +14,18 @@ The game keeps its list of items and effects, and its quests and map, in files t
 3. Untick the box under the list if you'd rather leave the world out.
 4. Send the list as an [issue](https://github.com/IshiakiZ/mcd2-save-editor/issues).
 
+## Send a play recording
+
+A list shows what your saves hold now. A recording shows what the game does to a save while you play, which is how the editor learns to do the same: what enchanting an item writes, what a level-up changes, what a Soul Storm's reward chest hands you.
+
+1. Choose **Menu → Play recorder…** and press **Start recording**.
+2. Play. Do the thing you'd like the editor to learn, and type a note when you do it ("opened the storm's chest").
+3. Press **Stop recording**, then **Share this recording…**
+4. It shows what the recording found, as it can be sent: new item IDs, what happened to your items, how your stats moved, quest steps and places, and your notes. Take out any line you'd rather not send.
+5. Press **Open a GitHub issue…**, or copy it.
+
+It leaves out the date, the time of day and where your saves are. The recording itself holds your whole hero save, so don't post its folder or anything else from it.
+
 ## What makes a list most useful
 
 - **Items the game gave you**, not ones made with the editor. The editor leaves out anything it would have written the same way itself, because that proves nothing.

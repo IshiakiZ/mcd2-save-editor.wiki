@@ -40,7 +40,7 @@ The editor never sends your saves, your hero's data or anything about you anywhe
 
 Links open in your own browser.
 
-**Share item IDs…** sends nothing by itself: it makes a list for you to read, and opens a GitHub issue in your browser for you to send or not. See [[Teach the editor]].
+**Share item IDs…** sends nothing by itself: it makes a list for you to read, and opens a GitHub issue in your browser for you to send or not. **Share this recording…**, in the play recorder, works the same way. See [[Teach the editor]].
 
 The edition built for Nexus Mods, which doesn't host programs that go online, does none of the three: everything that would open a connection is switched off when it's built (`dungeons2_editor/edition.py`), and the build checks that it refuses.
 
@@ -50,6 +50,6 @@ The .exe keeps backups, pictures and settings in `%LOCALAPPDATA%\MCD2 Save Edito
 
 **Backups contain your sign-in token, so don't share them.** A backup is a copy of your whole save folder.
 
-Don't post the play recorder's recordings whole either: they hold every version of your hero save the game wrote while it ran.
+Don't post the play recorder's recordings whole either: they hold every version of your hero save the game wrote while it ran. What can be sent is the copy **Share this recording…** shows, which leaves out the date, the time of day and where your saves are.
 
 The editor itself never reads or changes the sign-in, entitlement and device-ID files. See [[How saves are stored]].
