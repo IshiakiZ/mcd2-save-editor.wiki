@@ -69,13 +69,13 @@ An enchantment's saved strength isn't the number the game shows, so each tier of
 
 The effects the game rolls and the enchantment are what you can change. Nobody has tried every effect on every kind of item, so check the result in the game.
 
-## The Soulstorm Enhanced tag
+## Soulstorm Enhanced
 
-It can't be put on an item yet, but how the game saves it has very likely turned up. Gear from Soul Storm reward chests carries one effect more than its rarity usually gets, and that much the editor can already do: **Change effects…** lets you give an item the extra one.
+This used to be on the list of things the editor couldn't do. It can now: **Change effects…** has a tick box for it.
 
-The tag the game shows on such a piece is another matter: pieces given the extra effect that way show no tag in the game, so the effect alone isn't what the game goes by. The game's readable script files have a check for it (`IsSoulStormGearItem`) and nothing about where it's kept. For a long time no save the editor had seen held a piece with it: the only mark on any item in them was the one for an item you haven't looked at.
+In the game, gear from a Soul Storm's reward chest shows the Soulstorm Enhanced tag and carries one effect more than its rarity usually gets. A save holds the tag as a mark on the item, `SW.Item.Property.StorminatorReward`. A player's list showed it: a Special Clobberer with that mark and three rolled effects, where a Special gets two. It was then checked in the game: a copy of that Clobberer made with the editor shows Soulstorm Enhanced there, and the game kept the mark through its own saves.
 
-So **Share item IDs…** also lists any item saved with a mark or a field the editor has never met, whole, as the save holds it (less its pickup time and random seed; a number, a yes or no or one of the game's own names is passed on from a field it doesn't know, and any other text there is left out). That is how it turned up: a player's list holds a Special Clobberer saved with the mark `SW.Item.Property.StorminatorReward`, and with three rolled effects where a Special gets two. The editor will write that mark once someone has said the game shows Soulstorm Enhanced on such an item.
+The tick box puts on the mark and nothing else, so add the extra effect yourself, in the same window. It has been seen on a weapon; the editor offers it for armor and artifacts as well, where nobody has looked yet.
 
 ## The world is learned from saves too
 

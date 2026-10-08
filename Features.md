@@ -30,7 +30,9 @@ All 116 Uniques are there too: pick Unique rarity and a Sword is added as The Bu
 
 Give a weapon, armor piece or artifact the effects you pick (the game rolls a Rare item one and a Special item two, and never more than four), and a weapon or armor piece an enchantment.
 
-The editor writes them exactly as a real save holds them, so it offers the ones it has seen so far, plus anything on an item in your own saves, which it can copy to any other item. See [[Effects and Best for]], and [[Known limits]] for what it can't write yet.
+The editor writes them exactly as a real save holds them, so it offers the ones it has seen so far, plus anything on an item in your own saves, which it can copy to any other item.
+
+The same window has a **Soulstorm Enhanced** tick box: the mark the game puts on gear from a Soul Storm's reward chest. See [[Effects and Best for]], and [[Known limits]] for what it can't write yet.
 
 ## Best for
 

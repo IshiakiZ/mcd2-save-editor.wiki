@@ -20,7 +20,7 @@ On **Linux** (Steam through Proton, Flatpak and Snap Steam included) and on a **
 | **Stats** | Emeralds, Echo Shards, level, XP, enchantment points, and the Merchant, Blacksmith and Enchantsmith levels |
 | **Items** | Change rarity, power and count, equip, copy, delete, or turn an item into another one |
 | **Add items** | Any weapon, armor piece, artifact or talisman in the game, and the Uniques, which come with the effect of their own |
-| **Effects and enchantments** | **Change effects…** on an item's card: pick its effects and an enchantment yourself, or let **Best for** pick for damage, survival, mobility, loot, artifacts and souls, or companions |
+| **Effects and enchantments** | **Change effects…** on an item's card: pick its effects and an enchantment yourself, or let **Best for** pick for damage, survival, mobility, loot, artifacts and souls, or companions. A piece can be made **Soulstorm Enhanced** there too |
 | **Talismans** | See a talisman's level and raise it with **Level up**, saved exactly as the game saves a level-up |
 | **Enchantment books** | The **Books** tab shows the books your hero carries. **Add every book** gives it all 32 of the game's books, and the Enchantsmith then offers their enchantments |
 | **Presets** | Goals (Most money, Most XP, Best loot and more), the most powerful gear, and six complete kits |

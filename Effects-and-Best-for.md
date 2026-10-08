@@ -37,6 +37,10 @@ An effect that boosts one element's attacks, such as Pyromancer, is only picked 
 
 Best for never picks the effect a Unique already comes with: the game can roll it a second time, but nobody knows that the two add up, so the place goes to the next pick.
 
+## Soulstorm Enhanced
+
+Gear from a Soul Storm's reward chest shows this tag in the game, and has one more effect than its rarity usually gets. Tick **Soulstorm Enhanced** in the window and the editor puts the game's mark for it on the item. The tick box does only that, so add the extra effect yourself.
+
 ## Why some effects and tiers aren't there
 
 The editor writes an effect exactly the way a real save holds it, so it only offers what it has seen in real saves, plus anything on an item in your own saves. A tier nobody has seen saved is offered from the game's published numbers, and the editor asks before adding it.
