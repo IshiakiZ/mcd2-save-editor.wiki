@@ -39,7 +39,7 @@ Mistakes show up in red, and the editor stays within what the game allows unless
 
 ## 5. Save
 
-Press **Save to game**. The editor makes a backup first, every time. Then start the game.
+Press **Save to game**. The editor makes a backup first, every time. Then start the game: **Launch game**, next to it, starts it for you (the Xbox app's copy or Steam's, whichever your saves belong to).
 
 If the game, the Xbox app or Steam asks which save to keep, keep **this PC's**: that's the one with your changes.
 
@@ -50,3 +50,5 @@ Close the game and use **Menu → Restore a backup…** to go back to how things
 ## Updating
 
 When the editor opens it asks GitHub whether a newer version is out, and shows an **Update** button if one is. Your backups, pictures and settings live in `%LOCALAPPDATA%\MCD2 Save Editor`, so they stay when the editor's folder is replaced.
+
+The first time a new version opens, it shows what changed. **Menu → What's new…** shows that again.
