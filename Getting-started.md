@@ -4,7 +4,9 @@ Everything here is about your **offline** heroes. Online heroes are kept on the 
 
 [Download MCD2SaveEditor.zip](https://github.com/IshiakiZ/mcd2-save-editor/releases/latest), unzip it, and open **MCD2SaveEditor.exe** from inside the **MCD2SaveEditor** folder. Leave the .exe in its folder. There is nothing to install.
 
-If Windows says "Windows protected your PC", click **More info → Run anyway**: the .exe isn't code-signed.
+If Windows says "Windows protected your PC", click **More info → Run anyway**: the .exe isn't code-signed. [[Safety and privacy]] has more on that, and on checking your download.
+
+Rather not run an .exe, or on Linux or a Mac? See [[Running from source]] and [[Linux and Mac]].
 
 ## 2. Close the game
 
@@ -46,11 +48,15 @@ Mistakes show up in red, and the editor stays within what the game allows unless
 
 Press **Save to game**. The editor makes a backup first, every time. Then start the game: **Launch game**, next to it, starts it for you (the Xbox app's copy or Steam's, whichever your saves belong to).
 
+**Try a small change first** (a few emeralds, say), start the game and check it before making big ones.
+
 If the game, the Xbox app or Steam asks which save to keep, keep **this PC's**: that's the one with your changes.
 
 ## If something looks wrong
 
-Close the game and use **Menu → Restore a backup…** to go back to how things were before a save.
+Close the game and use **Menu → Restore a backup…** to go back to how things were before a save: pick a backup and press Restore.
+
+Every save first copies your whole save folder into the editor's `backups` folder. Restore writes a backup's saves over the ones in your save folder, so it can't bring back a hero you've since deleted in the game. Backups contain your sign-in token, so don't share them.
 
 ## Updating
 

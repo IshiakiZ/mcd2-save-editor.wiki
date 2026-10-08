@@ -9,9 +9,9 @@ An unofficial save editor for **Minecraft Dungeons II** on PC, for the **Xbox ap
 3. Open **MCD2SaveEditor.exe**. Leave it in its folder.
 4. Your hero opens. Make your changes and press **Save to game**.
 
-Windows may say "Windows protected your PC", because the .exe isn't code-signed: click **More info → Run anyway**. The README says [why antivirus tools sometimes flag it and how to check your download](https://github.com/IshiakiZ/mcd2-save-editor#antivirus-warnings-and-checking-the-download).
+Windows may say "Windows protected your PC", because the .exe isn't code-signed: click **More info → Run anyway**. [[Safety and privacy]] says why antivirus tools sometimes flag it, how to check your download, and what the editor goes online for.
 
-On **Linux** (Steam through Proton, Flatpak and Snap Steam included), download the source and run **Start Save Editor.sh**. It needs Python 3.10 or newer with Tkinter.
+On **Linux** (Steam through Proton, Flatpak and Snap Steam included) and on a **Mac**, the editor runs from its source: see [[Linux and Mac]]. On Windows you can do that too: see [[Running from source]].
 
 ## What you can do
 
@@ -39,20 +39,22 @@ On **Linux** (Steam through Proton, Flatpak and Snap Steam included), download t
 - **Stay close to your level.** Very high power or level may be undone by the game.
 - **The editor only writes what it has seen in a real save.** That's why some effects, enchantment tiers and one Unique's own effect aren't offered yet. **Menu → Share item IDs…** makes a list from your saves that teaches it more, and it now tells of the game's world too: quests, doors and minecart stations the editor hasn't seen. See [[Teach the editor]].
 
-The full list of limits is in the README under [What it can't do](https://github.com/IshiakiZ/mcd2-save-editor#what-it-cant-do).
+Everything it does is in [[Features]], and what it can't do yet, and why, is in [[Known limits]].
 
 ## Ask, suggest, report
 
 - **Questions, ideas and builds:** [Discussions](https://github.com/IshiakiZ/mcd2-save-editor/discussions)
 - **Bugs, and the lists Share item IDs makes:** [Issues](https://github.com/IshiakiZ/mcd2-save-editor/issues)
-- **What's new in each version:** [Releases](https://github.com/IshiakiZ/mcd2-save-editor/releases)
+- **What's new:** the newest versions on [Releases](https://github.com/IshiakiZ/mcd2-save-editor/releases), and every version in the [changelog](https://github.com/IshiakiZ/mcd2-save-editor/blob/main/CHANGELOG.md)
 
 ## In this wiki
 
-[[Getting started]] · [[Effects and Best for]] · [[Presets and kits]] · [[Linux and Mac]] · [[Connect an AI assistant]] · [[Troubleshooting]] · [[Teach the editor]] · [[How saves are stored]]
+**Using the editor:** [[Getting started]] · [[Features]] · [[Effects and Best for]] · [[Presets and kits]] · [[Connect an AI assistant]] · [[Linux and Mac]] · [[Running from source]]
+
+**Help:** [[Troubleshooting]] · [[Safety and privacy]] · [[Known limits]] · [[Teach the editor]] · [[How saves are stored]]
 
 ## More in the README
 
-[Features](https://github.com/IshiakiZ/mcd2-save-editor#features) · [Let an AI customise your hero](https://github.com/IshiakiZ/mcd2-save-editor#let-an-ai-customise-your-hero-mcp) · [How it works](https://github.com/IshiakiZ/mcd2-save-editor#how-it-works) · [Command line](https://github.com/IshiakiZ/mcd2-save-editor#command-line) · [Credits](https://github.com/IshiakiZ/mcd2-save-editor#credits-and-disclaimer)
+[Let an AI customise your hero](https://github.com/IshiakiZ/mcd2-save-editor#let-an-ai-customise-your-hero-mcp) · [How it works](https://github.com/IshiakiZ/mcd2-save-editor#how-it-works) · [Command line](https://github.com/IshiakiZ/mcd2-save-editor#command-line) · [Credits](https://github.com/IshiakiZ/mcd2-save-editor#credits-and-disclaimer)
 
 This is a fan project. It is not affiliated with or endorsed by Mojang Studios or Microsoft.

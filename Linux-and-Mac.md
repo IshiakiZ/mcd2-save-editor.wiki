@@ -24,7 +24,9 @@ On a Mac the game runs through a Windows layer. The editor looks for the same `S
 
 ## If your saves aren't found
 
-Use **Menu → Open a save folder…** and pick the `SaveGames` folder yourself. Hero saves are the `Character<id>.sav` files.
+Use **Menu → Open a save folder…** and pick the `SaveGames` folder yourself, or start the editor with `--profile <folder>`. Hero saves are the `Character<id>.sav` files.
+
+If your Steam saves are the Unreal Engine binary kind (they start with `GVAS`) instead of JSON, they show up as read-only.
 
 ## Before you save
 
