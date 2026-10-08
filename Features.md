@@ -24,7 +24,7 @@ Change rarity, power and count, equip or unequip, turn an item into another one,
 
 Pick any of the game's 180 weapons, armor pieces, artifacts and talismans, with pictures, search and a category filter, and tick **Equip it** to put it straight on your hero. Items show their in-game names.
 
-All 116 Uniques are there too: pick Unique rarity and a Sword is added as The Burning Blade, and kits come with their Uniques. A Unique comes with the effect of its own, saved the way the game saves it, for 115 of the 116. The one left, the Packleader Paws, says so before you add it. See [[Known limits]].
+All 116 Uniques are there too: pick Unique rarity and a Sword is added as The Burning Blade, and kits come with their Uniques. Every Unique comes with the effect of its own, saved the way the game saves it.
 
 ## Effects and enchantments
 

@@ -31,7 +31,7 @@ The .exe isn't code-signed, and antivirus tools sometimes flag programs packaged
 
 ## A Unique I made has no effect of its own
 
-A Unique made with an older version of the editor is without it. Open its card and press **Add its own effect**. One Unique, the Packleader Paws, can't be given its effect yet.
+A Unique made with an older version of the editor is without it. Open its card and press **Add its own effect**.
 
 ## An effect, a tier or an enchantment isn't offered
 

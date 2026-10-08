@@ -45,4 +45,4 @@ Your saves can fill the gaps: see [[Teach the editor]].
 
 ## A Unique's own effect
 
-A Unique comes with an effect of its own, the one its card describes. The editor adds it with the Unique, saved the way the game saves it, for 115 of the 116 Uniques. A Unique made with an older version of the editor has a button on its card, **Add its own effect**.
+A Unique comes with an effect of its own, the one its card describes. The editor adds it with the Unique, saved the way the game saves it, for all 116 Uniques. A Unique made with an older version of the editor has a button on its card, **Add its own effect**.

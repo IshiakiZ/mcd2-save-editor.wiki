@@ -20,13 +20,13 @@ To help everyone else, press **Share item IDs…** on the Help page (or run `pyt
 
 The Burning Blade, the Unique Sword, is `SW.Item.Sword_Unique1`, and the Oracle Tights are `SW.Item.MysticLeggings_Unique`. All 116 have now been seen in real saves (the last one, the Packleader Muzzle, in a player's collections), and every one is its base item's ID with `_Unique1` (weapons) or `_Unique` (armor) on the end. So adding a Unique, or making an item you own Unique, gives it the ID the game uses.
 
-## A Unique's own effect: 115 of the 116
+## A Unique's own effect: all 116
 
-In the game a Unique has an effect of its own, the one its card describes (the Prime Enchanter's Gauntlets' waves of lightning and ice, say). The game saves it on the item, apart from the effects it rolls, and the editor writes it exactly as a real save holds it: for the 96 Uniques that players' lists showed it on, and for 19 more that the game's files describe in the very same words as one of those. The Slaymore and the Humbler Greaves both deal 50% more damage to secondary targets, and wherever two such Uniques have both been seen, they are saved alike: later lists held eight Uniques the editor had worked out that way, each saved exactly as it wrote them.
+In the game a Unique has an effect of its own, the one its card describes (the Prime Enchanter's Gauntlets' waves of lightning and ice, say). The game saves it on the item, apart from the effects it rolls, and the editor writes it exactly as a real save holds it: for the 97 Uniques that players' lists showed it on, and for 19 more that the game's files describe in the very same words as one of those. The Slaymore and the Humbler Greaves both deal 50% more damage to secondary targets, and wherever two such Uniques have both been seen, they are saved alike: later lists held eight Uniques the editor had worked out that way, each saved exactly as it wrote them.
 
 Rebuilt with the editor, all 180 items on three players' lists came out the same as the game's own, key for key. And it works in the game: the Prime Enchanter's Gauntlets, added with the editor, came with their effect in play.
 
-The editor works none of these out by rule (a few are enchantments under another name, and the game spells two of them its own way), so the one Unique nobody has sent, the **Packleader Paws**, is added without its own effect: the editor says so before you add it, and on its card.
+The editor works none of these out by rule: a few are enchantments under another name, and the game spells two of them its own way. The last one nobody had sent, the Packleader Paws, came with a player's list in 1.15.1: Bowyer at a tier of its own, a 50% chance of an extra arrow.
 
 A Unique made by an older version is without its own effect too; its card has a button, **Add its own effect**. **Share item IDs…** lists the own effect of any Unique of yours that the editor has none for, or would write differently. (One it writes the same way proves nothing, since the Unique may be one you made with the editor.)
 
@@ -54,18 +54,18 @@ Four names were settled in the game itself: the enchantments a save calls Blowba
 
 ## Effects and enchantments: only the ones seen in a save
 
-The game keeps its list of effects in its encrypted files, so the editor learns how each one is saved from real saves: 60 gear effects and 21 enchantments so far, plus whatever is on your own items.
+The game keeps its list of effects in its encrypted files, so the editor learns how each one is saved from real saves: 60 gear effects and 22 enchantments so far, plus whatever is on your own items.
 
 The enchantments, by tier:
 
 - every tier: Ancient Alchemy
 - tiers I and III: Healing Smite, Piercing and Health Synergy
 - tiers II and III: Ender Quiver and Somersault
-- tier III: Chain Reaction, Thundering, Fire Aspect, Poison Fog, Gravity Pulse, Springload, Swirling, Barrier Brew, Artifact Amplifier, Cow Stampede, Crash Landing, Ender Mines, Lightning Surge, Power Amplifier and Soul Blast
+- tier III: Chain Reaction, Thundering, Fire Aspect, Poison Fog, Gravity Pulse, Springload, Swirling, Barrier Brew, Artifact Amplifier, Cow Stampede, Crash Landing, Dynamo, Ender Mines, Lightning Surge, Power Amplifier and Soul Blast
 
 The editor knows what the game calls all 60 effects, and the game's own numbers for them are published (MetaBot's table), so it also offers the tiers nobody has sent yet; it marks those as not seen and asks before adding one.
 
-An enchantment's saved strength isn't the number the game shows, so each tier of each enchantment has to be seen once: enchant one item with it in the game and the editor can put it on any other, and **Share item IDs…** sends it on for everyone. For some enchantments even that number isn't fixed: two players' saves hold Power Amplifier at tier III with two different numbers, and the editor writes the first it saw.
+An enchantment's saved strength isn't the number the game shows, so each tier of each enchantment has to be seen once: enchant one item with it in the game and the editor can put it on any other, and **Share item IDs…** sends it on for everyone. For some enchantments even that number isn't fixed: two players' saves hold Power Amplifier at tier III with two different numbers, and the editor writes the first it saw. Thundering at tier III has been saved with two numbers as well, 0.264703 and 0.5; there the editor writes 0.5, which is also the game's published number for the tier.
 
 The effects the game rolls and the enchantment are what you can change. Nobody has tried every effect on every kind of item, so check the result in the game.
 

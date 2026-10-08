@@ -37,7 +37,7 @@ On **Linux** (Steam through Proton, Flatpak and Snap Steam included) and on a **
 - **If you're asked which save to keep** after an edit, keep this PC's: that's the one with your changes.
 - **Something looks wrong in the game?** Close it and use **Menu → Restore a backup…**.
 - **Stay close to your level.** Very high power or level may be undone by the game.
-- **The editor only writes what it has seen in a real save.** That's why some effects, enchantment tiers and one Unique's own effect aren't offered yet. **Menu → Share item IDs…** makes a list from your saves that teaches it more, and it now tells of the game's world too: quests, doors and minecart stations the editor hasn't seen. See [[Teach the editor]].
+- **The editor only writes what it has seen in a real save.** That's why some enchantments and tiers aren't offered yet. **Menu → Share item IDs…** makes a list from your saves that teaches it more, and it now tells of the game's world too: quests, doors and minecart stations the editor hasn't seen. See [[Teach the editor]].
 
 Everything it does is in [[Features]], and what it can't do yet, and why, is in [[Known limits]].
 
