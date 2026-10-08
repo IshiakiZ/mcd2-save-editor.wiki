@@ -19,7 +19,7 @@ The best melee weapon, ranged weapon, armor, artifacts and talismans, each as it
 
 Six complete loadouts, built from published builds: **Melee damage**, **Greatbow sharpshooter**, **Close-range crossbow**, **Humbler tank**, **Soul caster** and **Companion support**.
 
-A kit adds its weapons, armor, artifacts and talismans, and can equip them. Its gear gets effects the game can roll on each piece, and enchantments once your hero has unlocked the Enchantsmith.
+A kit adds its weapons, armor, artifacts and talismans, and can equip them. Its gear gets effects the game can roll on each piece. Once your hero has unlocked the Enchantsmith, every weapon and armor piece also gets an enchantment: the one the build names where the editor can write it, and otherwise the editor's own pick for that kind of gear, a different one on each piece. The kit adds the books of the build's own picks too, so the Enchantsmith offers them.
 
 ## Good to know
 

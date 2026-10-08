@@ -33,7 +33,12 @@ The window is laid out like the game's inventory: your gear on the left, your in
 | Get enchantment books | **BOOKS** above your inventory, then **ADD EVERY BOOK**. One at a time: **+ ADD ITEMS**. **DELETE** on a book's card takes one away. With a book in your inventory, the Enchantsmith offers its enchantment |
 | Set your hero up in one go | **PRESETS…**. See [[Presets and kits]] |
 | Change emeralds, level and the town | **Stats & town**: click a number and type |
+| See your map and how far you've got | **MENU → World map…**: the ground your hero has explored, the doors it has found, its quests and minecart stations. It only shows; nothing is changed |
+| Write down what the game saves while you play | **MENU → Play recorder…**: leave it open and play. It only reads your saves |
+| Start the game | **LAUNCH GAME**, next to **SAVE TO GAME** |
 | See everything in the save | **Advanced** mode shows every value |
+
+![The world map: the ground a hero has explored, its doors, and how far it has got](images/world-map.png)
 
 Mistakes show up in red, and the editor stays within what the game allows unless you are in Advanced mode.
 
