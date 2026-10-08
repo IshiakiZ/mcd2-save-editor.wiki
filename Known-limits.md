@@ -75,7 +75,7 @@ It can't be put on an item yet, but how the game saves it has very likely turned
 
 The tag the game shows on such a piece is another matter: pieces given the extra effect that way show no tag in the game, so the effect alone isn't what the game goes by. The game's readable script files have a check for it (`IsSoulStormGearItem`) and nothing about where it's kept. For a long time no save the editor had seen held a piece with it: the only mark on any item in them was the one for an item you haven't looked at.
 
-So **Share item IDs…** also lists any item saved with a mark or a field the editor has never met, whole, as the save holds it (less its pickup time and random seed; a number, a yes or no or one of the game's own names is passed on from a field it doesn't know, and any other text there is left out). That is how it turned up: a player's list holds a Special Giant Club saved with the mark `SW.Item.Property.StorminatorReward`, and with three rolled effects where a Special gets two. The editor will write that mark once someone has said the game shows Soulstorm Enhanced on such an item.
+So **Share item IDs…** also lists any item saved with a mark or a field the editor has never met, whole, as the save holds it (less its pickup time and random seed; a number, a yes or no or one of the game's own names is passed on from a field it doesn't know, and any other text there is left out). That is how it turned up: a player's list holds a Special Clobberer saved with the mark `SW.Item.Property.StorminatorReward`, and with three rolled effects where a Special gets two. The editor will write that mark once someone has said the game shows Soulstorm Enhanced on such an item.
 
 ## The world is learned from saves too
 
