@@ -54,16 +54,16 @@ Four names were settled in the game itself: the enchantments a save calls Blowba
 
 ## Effects and enchantments: only the ones seen in a save
 
-The game keeps its list of effects in its encrypted files, so the editor learns how each one is saved from real saves: 60 gear effects and 23 enchantments so far, plus whatever is on your own items.
+The game keeps its list of effects in its encrypted files, so the editor learns how each one is saved from real saves: 60 gear effects and 24 enchantments so far, plus whatever is on your own items.
 
 The enchantments, by tier:
 
 - every tier: Ancient Alchemy
 - tiers I and III: Healing Smite, Piercing and Health Synergy
 - tiers II and III: Ender Quiver and Somersault
-- tier III: Chain Reaction, Thundering, Fire Aspect, Poison Fog, Gravity Pulse, Springload, Swirling, Barrier Brew, Artifact Amplifier, Cow Stampede, Crash Landing, Dynamo, Ender Mines, Lightning Surge, Power Amplifier, Soul Blast, and the one a save calls Multi Potion
+- tier III: Chain Reaction, Thundering, Fire Aspect, Poison Fog, Gravity Pulse, Springload, Swirling, Barrier Brew, Artifact Amplifier, Cow Stampede, Crash Landing, Dynamo, Ender Mines, Lightning Surge, Power Amplifier, Soul Blast, Tempo Theft, and the one a save calls Multi Potion
 
-The editor knows what the game calls all 60 effects, and the game's own numbers for them are published (MetaBot's table), so it also offers the tiers nobody has sent yet (18 of the 180 by now); it marks those as not seen and asks before adding one.
+The editor knows what the game calls all 60 effects, and the game's own numbers for them are published (MetaBot's table), so it also offers the tiers nobody has sent yet (9 of the 180 by now); it marks those as not seen and asks before adding one.
 
 An enchantment's saved strength isn't the number the game shows, so each tier of each enchantment has to be seen once: enchant one item with it in the game and the editor can put it on any other, and **Share item IDs…** sends it on for everyone. For some enchantments even that number isn't fixed: two players' saves hold Power Amplifier at tier III with two different numbers, and the editor writes the first it saw. Thundering at tier III has been saved with two numbers as well, 0.264703 and 0.5; there the editor writes 0.5, which is also the game's published number for the tier.
 
@@ -75,11 +75,11 @@ This used to be on the list of things the editor couldn't do. It can now: **Chan
 
 In the game, gear from a Soul Storm's reward chest shows the Soulstorm Enhanced tag and carries one effect more than its rarity usually gets. A save holds the tag as a mark on the item, `SW.Item.Property.StorminatorReward`. A player's list showed it: a Special Clobberer with that mark and three rolled effects, where a Special gets two. It was then checked in the game: a copy of that Clobberer made with the editor shows Soulstorm Enhanced there, and the game kept the mark through its own saves.
 
-The tick box puts on the mark and nothing else, so add the extra effect yourself, in the same window. It has been seen on a weapon; the editor offers it for armor and artifacts as well, where nobody has looked yet.
+The tick box puts on the mark and nothing else, so add the extra effect yourself, in the same window. It has been seen on weapons, a Special and a Unique; the editor offers it for armor and artifacts as well, where no save has shown it yet.
 
 ## The world is learned from saves too
 
-The game's quests, doors, minecart stations and regions are in its encrypted files, so the editor keeps a list of the world the way it keeps one of items: from saves. It started with what the developer's own hero had seen, early in the story. A player's list from a hero at level 80 has since taken it to 43 quests with their 900 steps, 198 doors, 21 minecart stations and 23 regions.
+The game's quests, doors, minecart stations and regions are in its encrypted files, so the editor keeps a list of the world the way it keeps one of items: from saves. It started with what the developer's own hero had seen, early in the story. Players' lists have since taken it to 44 quests with their 926 steps, 234 doors, 27 minecart stations and 25 regions.
 
 A hero that has been somewhere else shows more, so **Share item IDs…** adds, under the items, what your saves show of the world that the list doesn't have: each new quest with its steps and how they stand, each new door with its place, new minecart stations, regions (with the save's picture of the fog over one that's new, so the editor can work out how it lies), cutscenes, areas, achievements and puzzle pieces such as a cleared roadblock. If you've made play recordings it adds where they saw chests opened and where stations and cutscenes turned up.
 
