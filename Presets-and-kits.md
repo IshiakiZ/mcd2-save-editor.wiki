@@ -9,6 +9,7 @@
 | Best loot | Adds the talismans and gear that bring more drops and better rarity |
 | Upgrade my gear | Makes every weapon and armor piece you own Unique and every artifact Special, at the power you choose |
 | Fully upgraded town | Takes the Merchant, the Enchantsmith and the Blacksmith to their top level |
+| Every minecart station | Adds every minecart station players' saves have shown the editor to the ones your hero has found, so you can ride to them. The game's own achievement for finding every station is left alone, so a station added here may not count towards it |
 | Secret talisman hunt | The eight talismans tied to the game's secret quest |
 
 ## Most powerful gear

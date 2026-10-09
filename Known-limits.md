@@ -79,7 +79,7 @@ The tick box puts on the mark and nothing else, so add the extra effect yourself
 
 ## The world is learned from saves too
 
-The game's quests, doors, minecart stations and regions are in its encrypted files, so the editor keeps a list of the world the way it keeps one of items: from saves. It started with what the developer's own hero had seen, early in the story. A player's list from a hero at level 80 has since taken it to 43 quests with their 900 steps, 194 doors, 21 minecart stations and 23 regions.
+The game's quests, doors, minecart stations and regions are in its encrypted files, so the editor keeps a list of the world the way it keeps one of items: from saves. It started with what the developer's own hero had seen, early in the story. A player's list from a hero at level 80 has since taken it to 43 quests with their 900 steps, 198 doors, 21 minecart stations and 23 regions.
 
 A hero that has been somewhere else shows more, so **Share item IDs…** adds, under the items, what your saves show of the world that the list doesn't have: each new quest with its steps and how they stand, each new door with its place, new minecart stations, regions (with the save's picture of the fog over one that's new, so the editor can work out how it lies), cutscenes, areas, achievements and puzzle pieces such as a cleared roadblock. If you've made play recordings it adds where they saw chests opened and where stations and cutscenes turned up.
 
@@ -101,7 +101,7 @@ What they can say is what a save gives away:
 
 A recording holds every version of your hero save the game wrote while it ran, so treat the recordings folder like the backups folder: it's yours, and not for posting whole. What can be sent is the copy **Share this recording…** shows: see [[Teach the editor]].
 
-**Changing how far a hero has got isn't something the editor does yet:** a save lists only the quests its hero has met, so the later ones have to come from saves of heroes further along, and nobody has tried what the game does with a quest marked done by hand.
+**Changing how far a hero has got** is something the editor does in one way only: the **Every minecart station** preset adds the stations players' saves have shown to the ones your hero has found, the way the game saves a station it finds. Quests can't be changed: a save lists only the quests its hero has met, and nobody has tried what the game does with a quest marked done by hand.
 
 ## Best for is a recommendation, not a measurement
 

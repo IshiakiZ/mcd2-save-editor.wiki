@@ -52,7 +52,7 @@ The **Books** tab shows the books your hero carries. **Add every book** gives it
 
 ## Presets
 
-- **Goals:** Most money, Most XP, Best loot, Upgrade my gear, Fully upgraded town and Secret talisman hunt.
+- **Goals:** Most money, Most XP, Best loot, Upgrade my gear, Fully upgraded town, Every minecart station and Secret talisman hunt.
 - **Most powerful gear:** the best melee weapon, ranged weapon, armor, artifacts and talismans.
 - **Kits:** six complete loadouts from MetaBot's data-backed builds (Melee damage, Greatbow sharpshooter, Close-range crossbow, Humbler tank, Soul caster and Companion support).
 
