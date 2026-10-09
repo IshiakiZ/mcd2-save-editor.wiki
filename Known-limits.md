@@ -54,14 +54,14 @@ Four names were settled in the game itself: the enchantments a save calls Blowba
 
 ## Effects and enchantments: only the ones seen in a save
 
-The game keeps its list of effects in its encrypted files, so the editor learns how each one is saved from real saves: 60 gear effects and 24 enchantments so far, plus whatever is on your own items.
+The game keeps its list of effects in its encrypted files, so the editor learns how each one is saved from real saves: 60 gear effects and 26 enchantments so far, plus whatever is on your own items.
 
 The enchantments, by tier:
 
 - every tier: Ancient Alchemy
 - tiers I and III: Healing Smite, Piercing and Health Synergy
 - tiers II and III: Ender Quiver and Somersault
-- tier III: Chain Reaction, Thundering, Fire Aspect, Poison Fog, Gravity Pulse, Springload, Swirling, Barrier Brew, Artifact Amplifier, Cow Stampede, Crash Landing, Dynamo, Ender Mines, Lightning Surge, Power Amplifier, Soul Blast, Tempo Theft, and the one a save calls Multi Potion
+- tier III: Chain Reaction, Thundering, Fire Aspect, Poison Fog, Gravity Pulse, Springload, Swirling, Barrier Brew, Artifact Amplifier, Cow Stampede, Crash Landing, Dynamo, Ender Mines, Lightning Surge, Power Amplifier, Ricochet, Shockwave, Soul Blast, Tempo Theft, and the one a save calls Multi Potion
 
 The editor knows what the game calls all 60 effects, and the game's own numbers for them are published (MetaBot's table), so it also offers the tiers nobody has sent yet (7 of the 180 by now); it marks those as not seen and asks before adding one.
 
@@ -79,7 +79,7 @@ The tick box puts on the mark and nothing else, so add the extra effect yourself
 
 ## The world is learned from saves too
 
-The game's quests, doors, minecart stations and regions are in its encrypted files, so the editor keeps a list of the world the way it keeps one of items: from saves. It started with what the developer's own hero had seen, early in the story. Players' lists have since taken it to 44 quests with their 926 steps, 234 doors, 27 minecart stations and 25 regions.
+The game's quests, doors, minecart stations and regions are in its encrypted files, so the editor keeps a list of the world the way it keeps one of items: from saves. It started with what the developer's own hero had seen, early in the story. Players' lists have since taken it to 44 quests with their 926 steps, 242 doors, 27 minecart stations and 25 regions.
 
 A hero that has been somewhere else shows more, so **Share item IDs…** adds, under the items, what your saves show of the world that the list doesn't have: each new quest with its steps and how they stand, each new door with its place, new minecart stations, regions (with the save's picture of the fog over one that's new, so the editor can work out how it lies), cutscenes, areas, achievements and puzzle pieces such as a cleared roadblock. If you've made play recordings it adds where they saw chests opened and where stations and cutscenes turned up.
 
