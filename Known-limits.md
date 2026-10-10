@@ -48,22 +48,22 @@ A companion's talisman (the Tasty Bone and the like) levels up by tags, which ha
 
 **Collections and achievements.** When the game hands you a book it also files it in its collections and counts it towards an achievement. The editor leaves both alone, as it does for every item, and the game didn't add the editor's books to either afterwards, so a book added here counts for neither.
 
-**Names.** The editor knows all 32 of the game's books by their save ID (MetaBot lists 34 enchantments, two of them built into Uniques), and 27 of them by name as well. The other five came from players' collections with their IDs alone, so they go by those: Burst Bowstring, Guarding Strike, Multi Potion, Shadow Strike and Soul Aspect. MetaBot's enchantments that no book has been tied to are Bottomless Brew, Shadowcloak, Shielding Smite, Soul Blast and Tumbleshot: five IDs without a name and five names without a book, so they most likely pair off. Which goes with which is for someone who has the book to say, not for a guess. If you have one, pick it, press **Name it…**, and **Share item IDs…** sends the name on.
+**Names.** The editor knows all 32 of the game's books (MetaBot lists 34 enchantments, two of them built into Uniques), each by its save ID and by what the game calls it. The last five went by their IDs until a player who has them put names to four: the book a save calls Multi Potion is Bottomless Brew, Shadow Strike is Shadowcloak, Guarding Strike is Shielding Smite and Soul Aspect is Soul Blast. Each is borne out another way: Multi Potion, for one, is saved as 3 at tier III on a chest piece, and Bottomless Brew is the chestplate enchantment that gives 3 more potions there. The fifth, Burst Bowstring, is Tumbleshot by what was left: the last book without a name and the last enchantment without a book. If the game shows one of them under another name, open an issue and say so.
 
-Four names were settled in the game itself: the enchantments a save calls Blowback, Borealis, Channeling and Lingering Power, put on plain items with the editor, show there as Crash Landing, Ender Mines, Lightning Surge and Power Amplifier, and the one saved as Thundering is Thundering. The one saved as Soul Fire Aspect shows as Soul Blast; no book has that ID, so the Soul Aspect book, most likely its own, keeps its ID until a save ties the two.
+Four names were settled in the game itself: the enchantments a save calls Blowback, Borealis, Channeling and Lingering Power, put on plain items with the editor, show there as Crash Landing, Ender Mines, Lightning Surge and Power Amplifier, and the one saved as Thundering is Thundering. The one saved as Soul Fire Aspect shows as Soul Blast; no book has that ID, and its book is the one a save calls Soul Aspect.
 
 ## Effects and enchantments: only the ones seen in a save
 
-The game keeps its list of effects in its encrypted files, so the editor learns how each one is saved from real saves: 60 gear effects and 26 enchantments so far, plus whatever is on your own items.
+The game keeps its list of effects in its encrypted files, so the editor learns how each one is saved from real saves: 60 gear effects and 27 enchantments so far, plus whatever is on your own items.
 
 The enchantments, by tier:
 
 - every tier: Ancient Alchemy
 - tiers I and III: Healing Smite, Piercing and Health Synergy
 - tiers II and III: Ender Quiver and Somersault
-- tier III: Chain Reaction, Thundering, Fire Aspect, Poison Fog, Gravity Pulse, Springload, Swirling, Barrier Brew, Artifact Amplifier, Cow Stampede, Crash Landing, Dynamo, Ender Mines, Lightning Surge, Power Amplifier, Ricochet, Shockwave, Soul Blast, Tempo Theft, and the one a save calls Multi Potion
+- tier III: Chain Reaction, Thundering, Fire Aspect, Poison Fog, Gravity Pulse, Springload, Swirling, Barrier Brew, Artifact Amplifier, Cow Stampede, Crash Landing, Dynamo, Ender Mines, Lightning Surge, Power Amplifier, Ricochet, Shockwave, Soul Blast, Tempo Theft, Bottomless Brew and Critical Quiver
 
-The editor knows what the game calls all 60 effects, and the game's own numbers for them are published (MetaBot's table), so it also offers the tiers nobody has sent yet (7 of the 180 by now); it marks those as not seen and asks before adding one.
+The editor knows what the game calls all 60 effects, and the game's own numbers for them are published (MetaBot's table), so it also offers the tiers nobody has sent yet (4 of the 180 by now); it marks those as not seen and asks before adding one.
 
 An enchantment's saved strength isn't the number the game shows, so each tier of each enchantment has to be seen once: enchant one item with it in the game and the editor can put it on any other, and **Share item IDs…** sends it on for everyone. For some enchantments even that number isn't fixed: two players' saves hold Power Amplifier at tier III with two different numbers, and the editor writes the first it saw. Thundering at tier III has been saved with two numbers as well, 0.264703 and 0.5; there the editor writes 0.5, which is also the game's published number for the tier.
 
@@ -79,7 +79,7 @@ The tick box puts on the mark and nothing else, so add the extra effect yourself
 
 ## The world is learned from saves too
 
-The game's quests, doors, minecart stations and regions are in its encrypted files, so the editor keeps a list of the world the way it keeps one of items: from saves. It started with what the developer's own hero had seen, early in the story. Players' lists have since taken it to 44 quests with their 926 steps, 242 doors, 27 minecart stations and 25 regions.
+The game's quests, doors, minecart stations and regions are in its encrypted files, so the editor keeps a list of the world the way it keeps one of items: from saves. It started with what the developer's own hero had seen, early in the story. Players' lists have since taken it to 44 quests with their 926 steps, 245 doors, 27 minecart stations and 25 regions.
 
 A hero that has been somewhere else shows more, so **Share item IDs…** adds, under the items, what your saves show of the world that the list doesn't have: each new quest with its steps and how they stand, each new door with its place, new minecart stations, regions (with the save's picture of the fog over one that's new, so the editor can work out how it lies), cutscenes, areas, achievements and puzzle pieces such as a cleared roadblock. If you've made play recordings it adds where they saw chests opened and where stations and cutscenes turned up.
 

@@ -4,7 +4,7 @@ The game keeps its list of items and effects, and its quests and map, in files t
 
 - **Effects and their tiers.** A tier nobody has sent yet becomes one the editor can write for everyone.
 - **Enchantments.** Enchant an item at the Enchantsmith, and the editor can copy that enchantment from your save.
-- **What the game calls things.** Five enchantment books are still known only by the name the save uses.
+- **What the game calls things.** Anything the editor knows only by the name a save uses gets a **Name it…** button on its card. Nothing does at the moment: the last five enchantment books got their names this way.
 - **The world.** Quests and their steps, doors and where they are, minecart stations and regions. The editor's list of the world starts early in the story, so a hero further along has the rest. If you've used the play recorder, your list also says where chests were opened and where minecart stations turned up.
 
 ## How to send it
