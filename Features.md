@@ -72,7 +72,7 @@ Items by most powerful, highest item level, most item XP, rarest, most effects, 
 
 ## Pictures
 
-The game's own item pictures, for every item but one. The editor gets them by itself when it opens, from batch-ly.com (the developer's site), and keeps them on your PC; **Menu → Don't get item pictures automatically** turns that off, and **Menu → Get item pictures…** gets them when you ask. If that set isn't there, **Get item pictures…** gets the Minecraft Wiki's instead. Items without a picture get a pixel-art icon.
+The game's own item pictures, for every item but one. The editor gets them by itself when it opens, from batch-ly.com (the developer's site), and keeps them on your PC; **Menu → Pictures → Don't get item pictures automatically** turns that off, and **Menu → Pictures → Get item pictures…** gets them when you ask. If that set isn't there, **Get item pictures…** gets the Minecraft Wiki's instead. Items without a picture get a pixel-art icon.
 
 Your own pictures win over both. For an item without one, snip its tile in the game (Windows+Shift+S), pick it in the editor and press **Paste picture**: the editor cuts the item out and keeps it on your PC. What the editor goes online for is in [[Safety and privacy]].
 
@@ -90,13 +90,13 @@ Advanced is the technical view: every item in a sortable list, a tree of every v
 
 ## World map
 
-**Menu → World map…** draws the ground your hero has explored, straight from its save and the same way round as the game's own map: the clearer the fog over a square, the greener, with every door you've found on it. Scroll to zoom, drag to move, tick **Names** to label the dots.
+**Menu → World → World map…** draws the ground your hero has explored, straight from its save and the same way round as the game's own map: the clearer the fog over a square, the greener, with every door you've found on it. Scroll to zoom, drag to move, tick **Names** to label the dots.
 
 Beside it is how far the hero has got: the story quests, every quest and its steps, minecart stations by the game's names, what you may have missed, and the game's own counts (chests opened, achievements). It's a view: nothing is changed.
 
 ## Story progress
 
-**Menu → Story progress…** lists every quest of your hero, group by group: the main story, each area's side quests, and the rest. For each one it shows how it stands (not open yet, available, active, finished), how many of its steps are done, and which quest the game tracks on screen. Pick a quest to see every step, with what the step is about where its name says so. Under your hero's own quests are the ones it hasn't met yet, which the editor knows from other players' saves.
+**Menu → World → Story progress…** lists every quest of your hero, group by group: the main story, each area's side quests, and the rest. For each one it shows how it stands (not open yet, available, active, finished), how many of its steps are done, and which quest the game tracks on screen. Pick a quest to see every step, with what the step is about where its name says so. Under your hero's own quests are the ones it hasn't met yet, which the editor knows from other players' saves.
 
 ![Story progress: a hero's quests and steps, with the buttons that change them](images/story-progress.png)
 
@@ -113,7 +113,7 @@ Like every other change, these wait for **Save to game**, which backs up your sa
 
 ## Play recorder
 
-**Menu → Play recorder…** writes down what the game saves while you play: items picked up and changed, stats, every quest step, minecart stations, doors, cutscenes, chests you open and the ground you explored, each with where it happened.
+**Menu → World → Play recorder…** writes down what the game saves while you play: items picked up and changed, stats, every quest step, minecart stations, doors, cutscenes, chests you open and the ground you explored, each with where it happened.
 
 What it records puts more on the world map: where a station, a cutscene or a chest turned up. **Show the map** opens the map from there. It only reads your saves, and everything it writes stays on your PC.
 
@@ -125,13 +125,13 @@ A button next to **Save to game** starts Minecraft Dungeons II, the Xbox app's c
 
 ## Suggest something
 
-**Menu → Suggest something…** is where to leave an idea for the editor, or to say what it gets wrong. Write it in the box, then **Open a GitHub issue…**: your browser opens the editor's page on GitHub with what you wrote filled in, and you press the green button there to send it (you need a free GitHub account). **Copy** puts it on the clipboard instead, to paste anywhere else.
+**Menu → Share and suggest → Suggest something…** is where to leave an idea for the editor, or to say what it gets wrong. Write it in the box, then **Open a GitHub issue…**: your browser opens the editor's page on GitHub with what you wrote filled in, and you press the green button there to send it (you need a free GitHub account). **Copy** puts it on the clipboard instead, to paste anywhere else.
 
 A line about the editor goes with it, unless you untick it: its version, which kind of saves are open, the mode and the look. Nothing of your saves is in it, and the editor sends nothing itself.
 
 ## What's new
 
-The first time a new version opens, it shows what changed: the main things in a line each, with a picture where one says it better. That window waits for you to close it, so the news isn't missed. **Menu → What's new…** shows it again. The notes and their pictures come with the editor, so nothing is fetched to show them.
+The first time a new version opens, it shows what changed: the main things in a line each, with a picture where one says it better. That window waits for you to close it, so the news isn't missed. **Menu → Updates → What's new…** shows it again. The notes and their pictures come with the editor, so nothing is fetched to show them.
 
 ## Updates itself
 

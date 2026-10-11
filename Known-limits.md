@@ -103,7 +103,7 @@ A recording holds every version of your hero save the game wrote while it ran, s
 
 ## Story progress
 
-**Menu → Story progress…** changes whole quests, and the **Every minecart station** preset adds stations. Both write only what a save has been seen to hold.
+**Menu → World → Story progress…** changes whole quests, and the **Every minecart station** preset adds stations. Both write only what a save has been seen to hold.
 
 - **A finished quest has every step done.** That holds for all 26 finished quests in the saves the editor has been shown, from five heroes, so that is what **Finish it** writes. A step that counts something (five enemies to defeat) gets the number the game saved with it, where a save has shown that; 171 such numbers are known.
 - **A quest can't be moved on by one step.** Steps come in groups that run in order, side by side or by choice. A save lists them flat, and which step follows which is in the game's encrypted files.

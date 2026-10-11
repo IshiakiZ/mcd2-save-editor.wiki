@@ -9,7 +9,7 @@ The game keeps its list of items and effects, and its quests and map, in files t
 
 ## How to send it
 
-1. Open the editor and choose **Menu → Share item IDs…**
+1. Open the editor and choose **Menu → Share and suggest → Share item IDs…**
 2. It lists what your saves hold that the editor doesn't know yet: item and effect IDs, their numbers, any item names you typed in, and under those, what your saves show of the world. Every line is there to read before anything is sent, all of it in the game's own names and numbers. Nothing about your account or your hero's ID is in it.
 3. Untick the box under the list if you'd rather leave the world out.
 4. Send the list as an [issue](https://github.com/IshiakiZ/mcd2-save-editor/issues).
@@ -18,7 +18,7 @@ The game keeps its list of items and effects, and its quests and map, in files t
 
 A list shows what your saves hold now. A recording shows what the game does to a save while you play, which is how the editor learns to do the same: what enchanting an item writes, what a level-up changes, what a Soul Storm's reward chest hands you.
 
-1. Choose **Menu → Play recorder…** and press **Start recording**.
+1. Choose **Menu → World → Play recorder…** and press **Start recording**.
 2. Play. Do the thing you'd like the editor to learn, and type a note when you do it ("opened the storm's chest").
 3. Press **Stop recording**, then **Share this recording…**
 4. It shows what the recording found, as it can be sent: new item IDs, what happened to your items, how your stats moved, quest steps and places, and your notes. Take out any line you'd rather not send.

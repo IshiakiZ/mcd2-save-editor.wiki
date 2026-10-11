@@ -35,11 +35,11 @@ The window is laid out like the game's inventory: your gear on the left, your in
 | Get enchantment books | **BOOKS** above your inventory, then **ADD EVERY BOOK**. One at a time: **+ ADD ITEMS**. **DELETE** on a book's card takes one away. With a book in your inventory, the Enchantsmith offers its enchantment |
 | Set your hero up in one go | **PRESETS…**. See [[Presets and kits]] |
 | Change emeralds, level and the town | **Stats & town**: click a number and type |
-| See your map and how far you've got | **MENU → World map…**: the ground your hero has explored, the doors it has found, its quests and minecart stations. It only shows; nothing is changed |
-| Change how far you've got in the story | **MENU → Story progress…**: pick a quest, then **Finish it**, **Start it over** or **Add it**. **Where the hero starts** sets the minecart station your hero was last at |
-| Write down what the game saves while you play | **MENU → Play recorder…**: leave it open and play. It only reads your saves |
+| See your map and how far you've got | **MENU → World → World map…**: the ground your hero has explored, the doors it has found, its quests and minecart stations. It only shows; nothing is changed |
+| Change how far you've got in the story | **MENU → World → Story progress…**: pick a quest, then **Finish it**, **Start it over** or **Add it**. **Where the hero starts** sets the minecart station your hero was last at |
+| Write down what the game saves while you play | **MENU → World → Play recorder…**: leave it open and play. It only reads your saves |
 | Start the game | **LAUNCH GAME**, next to **SAVE TO GAME** |
-| Tell the developer an idea, or what goes wrong | **MENU → Suggest something…**: write it, then **Open a GitHub issue…** or **Copy** |
+| Tell the developer an idea, or what goes wrong | **MENU → Share and suggest → Suggest something…**: write it, then **Open a GitHub issue…** or **Copy** |
 | See everything in the save | **Advanced** mode shows every value |
 
 ![The world map: the ground a hero has explored, its doors, and how far it has got](images/world-map.png)
@@ -62,6 +62,6 @@ Every save first copies your whole save folder into the editor's `backups` folde
 
 ## Updating
 
-When the editor opens it asks GitHub whether a newer version is out, and shows an **Update** button if one is. It also gets the game's item pictures from batch-ly.com, the developer's site, if this PC hasn't got them yet; **Menu → Don't get item pictures automatically** turns that off. Your backups, pictures and settings live in `%LOCALAPPDATA%\MCD2 Save Editor`, so they stay when the editor's folder is replaced.
+When the editor opens it asks GitHub whether a newer version is out, and shows an **Update** button if one is. It also gets the game's item pictures from batch-ly.com, the developer's site, if this PC hasn't got them yet; **Menu → Pictures → Don't get item pictures automatically** turns that off. Your backups, pictures and settings live in `%LOCALAPPDATA%\MCD2 Save Editor`, so they stay when the editor's folder is replaced.
 
-The first time a new version opens, it shows what changed, and waits for you to close that. **Menu → What's new…** shows it again.
+The first time a new version opens, it shows what changed, and waits for you to close that. **Menu → Updates → What's new…** shows it again.
