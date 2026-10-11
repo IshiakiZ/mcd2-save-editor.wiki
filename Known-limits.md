@@ -54,14 +54,14 @@ Four names were settled in the game itself: the enchantments a save calls Blowba
 
 ## Effects and enchantments: only the ones seen in a save
 
-The game keeps its list of effects in its encrypted files, so the editor learns how each one is saved from real saves: 60 gear effects and 27 enchantments so far, plus whatever is on your own items.
+The game keeps its list of effects in its encrypted files, so the editor learns how each one is saved from real saves: 60 gear effects and 28 enchantments so far, plus whatever is on your own items.
 
 The enchantments, by tier:
 
 - every tier: Ancient Alchemy
 - tiers I and III: Healing Smite, Piercing and Health Synergy
 - tiers II and III: Ender Quiver and Somersault
-- tier III: Chain Reaction, Thundering, Fire Aspect, Poison Fog, Gravity Pulse, Springload, Swirling, Barrier Brew, Artifact Amplifier, Cow Stampede, Crash Landing, Dynamo, Ender Mines, Lightning Surge, Power Amplifier, Ricochet, Shockwave, Soul Blast, Tempo Theft, Bottomless Brew and Critical Quiver
+- tier III: Chain Reaction, Thundering, Fire Aspect, Poison Fog, Gravity Pulse, Springload, Swirling, Barrier Brew, Artifact Amplifier, Cow Stampede, Crash Landing, Dynamo, Ender Mines, Lightning Surge, Power Amplifier, Ricochet, Shockwave, Soul Blast, Tempo Theft, Bottomless Brew, Critical Quiver and Buddy Brew
 
 The editor knows what the game calls all 60 effects, and the game's own numbers for them are published (MetaBot's table), so it also offers the tiers nobody has sent yet (2 of the 180 by now); it marks those as not seen and asks before adding one.
 
