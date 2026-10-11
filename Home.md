@@ -25,6 +25,7 @@ On **Linux** (Steam through Proton, Flatpak and Snap Steam included) and on a **
 | **Enchantment books** | The **Books** tab shows the books your hero carries. **Add every book** gives it all 32 of the game's books, and the Enchantsmith then offers their enchantments |
 | **Presets** | Goals (Most money, Most XP, Best loot and more), the most powerful gear, and six complete kits |
 | **World map** | **Menu → World map…** draws the ground your hero has explored, the same way round as the game's own map, with every door it has found. Beside it: the story quests, every quest and its steps, minecart stations, and what you may have missed. Nothing is changed by looking |
+| **Story progress** | **Menu → Story progress…** lists every quest with its steps and how far your hero has got. Finish a quest, start one over, add one your hero hasn't met, pick the quest the game tracks, and set the minecart station your hero starts at |
 | **Play recorder** | **Menu → Play recorder…** writes down what the game saves while you play: items, stats, quest steps, minecart stations, doors, chests you open and the ground you explored. What it records puts more on the world map, and **Share this recording…** sends what it found, if you choose to. It only reads your saves |
 | **Launch game** | A button next to **Save to game** starts Minecraft Dungeons II for you |
 | **Two looks** | **Menu → Look** switches between **Original**, the look it opens in, and **Liquid Glass**, with rounded glass panels and buttons. The editor remembers your choice |

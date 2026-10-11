@@ -85,7 +85,7 @@ A hero that has been somewhere else shows more, so **Share item IDs…** adds, u
 
 All of it is in the game's own names and numbers: no hero's ID or name, nothing from your inventory beyond the items' part, nothing about when you played. You see every line before anything is sent, and a tick box under the list leaves the world out.
 
-This is what the editor needs before it can do more with the map, and before it could ever change how far a hero has got: the names and steps of the quests your hero has met and the developer's hasn't. `tools/build_world_list.py` puts a list someone sent into the editor's own.
+This is what the editor works from when it changes how far a hero has got: a quest your hero hasn't met can only be added if another hero's save has listed its steps. `tools/build_world_list.py` puts a list someone sent into the editor's own.
 
 ## The play recorder and the world map
 
@@ -101,7 +101,17 @@ What they can say is what a save gives away:
 
 A recording holds every version of your hero save the game wrote while it ran, so treat the recordings folder like the backups folder: it's yours, and not for posting whole. What can be sent is the copy **Share this recording…** shows: see [[Teach the editor]].
 
-**Changing how far a hero has got** is something the editor does in one way only: the **Every minecart station** preset adds the stations players' saves have shown to the ones your hero has found, the way the game saves a station it finds. Quests can't be changed: a save lists only the quests its hero has met, and nobody has tried what the game does with a quest marked done by hand.
+## Story progress
+
+**Menu → Story progress…** changes whole quests, and the **Every minecart station** preset adds stations. Both write only what a save has been seen to hold.
+
+- **A finished quest has every step done.** That holds for all 26 finished quests in the saves the editor has been shown, from five heroes, so that is what **Finish it** writes. A step that counts something (five enemies to defeat) gets the number the game saved with it, where a save has shown that; 171 such numbers are known.
+- **A quest can't be moved on by one step.** Steps come in groups that run in order, side by side or by choice. A save lists them flat, and which step follows which is in the game's encrypted files.
+- **What the game gives for a quest isn't added.** Items, XP and achievements are the game's to give, when it finishes a quest itself.
+- **What follows a quest is known for six quests.** When the game finishes a quest it lists the quests that open next. The developer's play recordings caught that six times, and for those quests **Finish it** lists the same ones: replayed against the recordings, the editor's result is the game's own. For every other quest the editor doesn't know yet what opens next, and the window says so. **Add it** lists the next quest by hand.
+- **A recording teaches it.** If you finish a quest in the game with the play recorder on, the recording shows what the game opened, and **Share item IDs…** tells it with the rest.
+- **What a step is about is the editor's reading.** E is a place to reach, K enemies to defeat, I something to interact with, read off the step's name and the names of the game's own goals. The game keeps the words in its own files.
+- **Where the hero starts** sets two things: the minecart station the save says the hero was last at, and the area it's in. A save keeps no other position.
 
 ## Best for is a recommendation, not a measurement
 

@@ -94,6 +94,23 @@ Advanced is the technical view: every item in a sortable list, a tree of every v
 
 Beside it is how far the hero has got: the story quests, every quest and its steps, minecart stations by the game's names, what you may have missed, and the game's own counts (chests opened, achievements). It's a view: nothing is changed.
 
+## Story progress
+
+**Menu → Story progress…** lists every quest of your hero, group by group: the main story, each area's side quests, and the rest. For each one it shows how it stands (not open yet, available, active, finished), how many of its steps are done, and which quest the game tracks on screen. Pick a quest to see every step, with what the step is about where its name says so. Under your hero's own quests are the ones it hasn't met yet, which the editor knows from other players' saves.
+
+![Story progress: a hero's quests and steps, with the buttons that change them](images/story-progress.png)
+
+Four buttons change the quest you picked:
+
+- **Finish it** marks the quest and every one of its steps as done, the way a save holds a finished quest.
+- **Start it over** makes it available again with every step unset.
+- **Add it** lists a quest your hero hasn't met as available, the way the game lists a quest it has just opened.
+- **Track it** makes an active quest the one the game shows on screen.
+
+**Where the hero starts**, at the bottom, sets the minecart station the save says your hero was last at, and its area. A save keeps no other position for a hero. You can pick any station your hero has found, or the town's fountain.
+
+Like every other change, these wait for **Save to game**, which backs up your saves first. What the editor can't do here is in [[Known limits]].
+
 ## Play recorder
 
 **Menu → Play recorder…** writes down what the game saves while you play: items picked up and changed, stats, every quest step, minecart stations, doors, cutscenes, chests you open and the ground you explored, each with where it happened.

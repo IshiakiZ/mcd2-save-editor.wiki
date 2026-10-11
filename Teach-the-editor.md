@@ -32,5 +32,6 @@ It leaves out the date, the time of day and where your saves are. The recording 
 - **Enchantments at each tier.** Enchant something at tier I, II and III and the editor learns all three.
 - **Names.** When the list asks what the game calls something, the name on the item's card in the game is the answer. To name an enchantment, put it on an item and read what the game calls it there.
 - **A hero far into the story.** Its quests and doors are the ones the editor is missing.
+- **A quest finished with the play recorder on.** The recording shows which quests the game opened after it, which is what **Finish it** in Story progress needs to do the same.
 
 People who send lists are credited in the README.

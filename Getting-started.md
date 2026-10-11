@@ -36,6 +36,7 @@ The window is laid out like the game's inventory: your gear on the left, your in
 | Set your hero up in one go | **PRESETS…**. See [[Presets and kits]] |
 | Change emeralds, level and the town | **Stats & town**: click a number and type |
 | See your map and how far you've got | **MENU → World map…**: the ground your hero has explored, the doors it has found, its quests and minecart stations. It only shows; nothing is changed |
+| Change how far you've got in the story | **MENU → Story progress…**: pick a quest, then **Finish it**, **Start it over** or **Add it**. **Where the hero starts** sets the minecart station your hero was last at |
 | Write down what the game saves while you play | **MENU → Play recorder…**: leave it open and play. It only reads your saves |
 | Start the game | **LAUNCH GAME**, next to **SAVE TO GAME** |
 | See everything in the save | **Advanced** mode shows every value |

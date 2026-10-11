@@ -39,6 +39,7 @@ If you run the editor from its source (on Linux or a Mac, say), the server is `p
 - Set a talisman's level, or get a companion's talisman ready to level up
 - Add enchantment books: one, or every one your hero is without
 - Apply presets and kits
+- List the story's quests, finish one, start one over, add one or track one, and set the minecart station the hero starts at
 
 ## What keeps it safe
 
