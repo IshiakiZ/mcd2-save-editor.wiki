@@ -92,7 +92,17 @@ Advanced is the technical view: every item in a sortable list, a tree of every v
 
 **Menu → World → World map…** draws the ground your hero has explored, straight from its save and the same way round as the game's own map: the clearer the fog over a square, the greener, with every door you've found on it. Scroll to zoom, drag to move, tick **Names** to label the dots.
 
-Beside it is how far the hero has got: the story quests, every quest and its steps, minecart stations by the game's names, what you may have missed, and the game's own counts (chests opened, achievements). It's a view: nothing is changed.
+With **Not found yet** ticked, the map also shows what the editor knows from other players' saves and your hero hasn't found, as hollow dots: doors, exactly where those saves have them, minecart stations and cutscenes around where a play recording saw them turn up, and the spots where recordings saw chests opened. Rocks that move out of the way, keys, locks and gates have a colour of their own, where a recording has given one a place; point at one to see how it stands for your hero.
+
+Beside it is how far the hero has got: the story quests, every quest and its steps, minecart stations by the game's names, what you may have missed, and the game's own counts (chests opened, achievements).
+
+![The world map: the ground a hero has explored, its doors, and how far it has got](images/world-map.png)
+
+**Discover the whole map** lifts the fog of the whole map: every square of every region your save has a picture for, and every region the editor knows that your hero hasn't been to, 25 regions in all. It asks first, and it finds nothing for you: doors, minecart stations and chests stay as they are. One thing to know before you press it: the play recorder tells where a chest was opened by the fog that lifts as you explore, so on a hero with the whole map discovered it can only tell the area.
+
+**Open the shortcuts** marks the rocks that block a way round, and a bridge, as moved: the ones the game moves once you've come round to their far side. **Open the key gates** opens the gates that a key opens, and with each gate marks its lock as having its key and the key as taken, the way a save holds them once you've opened one by playing. Both ask first, and both keep to the overworld: what's inside a dungeon is left alone. The list beside the map says how many of each are open.
+
+Apart from those three buttons the window is a view, and nothing is changed.
 
 ## Story progress
 
@@ -106,6 +116,10 @@ Four buttons change the quest you picked:
 - **Start it over** makes it available again with every step unset.
 - **Add it** lists a quest your hero hasn't met as available, the way the game lists a quest it has just opened.
 - **Track it** makes an active quest the one the game shows on screen.
+
+**Finish all**, on a group's own line, finishes every quest of that group: the ones your hero is in the middle of, the ones it has only met and the ones it hasn't met. **Finish the whole game…**, at the bottom, does that for every quest the editor knows. Both say what they're about to do and ask first.
+
+A quest that reads **finish again** was finished without the number a save holds with some finished steps, which version 1.16.0 left out where it hadn't seen one. Finishing it once more gives the steps their numbers and changes nothing else, and Finish all takes such quests along.
 
 **Where the hero starts**, at the bottom, sets the minecart station the save says your hero was last at, and its area. A save keeps no other position for a hero, and the game starts your hero there the next time it loads it. You can pick any station your hero has found, or the town's fountain.
 
