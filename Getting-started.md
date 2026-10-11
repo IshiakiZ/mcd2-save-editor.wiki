@@ -60,6 +60,6 @@ Every save first copies your whole save folder into the editor's `backups` folde
 
 ## Updating
 
-When the editor opens it asks GitHub whether a newer version is out, and shows an **Update** button if one is. Your backups, pictures and settings live in `%LOCALAPPDATA%\MCD2 Save Editor`, so they stay when the editor's folder is replaced.
+When the editor opens it asks GitHub whether a newer version is out, and shows an **Update** button if one is. It also gets the game's item pictures from batch-ly.com, the developer's site, if this PC hasn't got them yet; **Menu → Don't get item pictures automatically** turns that off. Your backups, pictures and settings live in `%LOCALAPPDATA%\MCD2 Save Editor`, so they stay when the editor's folder is replaced.
 
-The first time a new version opens, it shows what changed. **Menu → What's new…** shows that again.
+The first time a new version opens, it shows what changed, and waits for you to close that. **Menu → What's new…** shows it again.

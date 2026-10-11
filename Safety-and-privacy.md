@@ -32,11 +32,14 @@ You don't have to take anyone's word for what's in the download:
 
 ## Privacy
 
-The editor never sends your saves, your hero's data or anything about you anywhere. It contacts other computers in three cases only:
+The editor never sends your saves, your hero's data or anything about you anywhere. It contacts other computers in these cases only:
 
 1. **When its window opens,** it asks GitHub (api.github.com) which version is the latest. That request carries only what any web request does: your IP address, and the editor's name and version.
-2. **When you press Update,** it downloads that version from GitHub.
-3. **When you ask for item pictures,** it downloads them from minecraft.wiki.
+2. **When its window opens,** it also asks batch-ly.com, the developer's own site, for the list of the editor's item pictures, and downloads the ones this PC hasn't got: all of them the first time, then only new ones. Those requests carry the same and no more. **Menu → Don't get item pictures automatically** turns this off.
+3. **When you press Update,** it downloads that version from GitHub.
+4. **When you ask for item pictures** (**Menu → Get item pictures…**), it gets them from batch-ly.com, or from minecraft.wiki if they aren't there. The Minecraft Wiki is never asked unless you ask.
+
+The edition for Nexus Mods does none of this: it never goes online.
 
 Links open in your own browser.
 

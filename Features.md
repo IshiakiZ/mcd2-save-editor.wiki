@@ -72,9 +72,9 @@ Items by most powerful, highest item level, most item XP, rarest, most effects, 
 
 ## Pictures
 
-Item pictures from the Minecraft Wiki, downloaded on request, or your own. The editor cuts the item out of the wiki's pictures so it sits on the game-style tiles; items without a picture get a pixel-art icon.
+The game's own item pictures, for every item but one. The editor gets them by itself when it opens, from batch-ly.com (the developer's site), and keeps them on your PC; **Menu → Don't get item pictures automatically** turns that off, and **Menu → Get item pictures…** gets them when you ask. If that set isn't there, **Get item pictures…** gets the Minecraft Wiki's instead. Items without a picture get a pixel-art icon.
 
-For an item the wiki doesn't have, snip its tile in the game (Windows+Shift+S), pick it in the editor and press **Paste picture**: the editor cuts the item out and keeps it on your PC.
+Your own pictures win over both. For an item without one, snip its tile in the game (Windows+Shift+S), pick it in the editor and press **Paste picture**: the editor cuts the item out and keeps it on your PC. What the editor goes online for is in [[Safety and privacy]].
 
 ## Names you teach it, and Share item IDs
 
@@ -108,7 +108,7 @@ A button next to **Save to game** starts Minecraft Dungeons II, the Xbox app's c
 
 ## What's new
 
-The first time a new version opens, it shows what changed, and **Menu → What's new…** shows it again. The notes come with the editor, so nothing is fetched.
+The first time a new version opens, it shows what changed: the main things in a line each, with a picture where one says it better. That window waits for you to close it, so the news isn't missed. **Menu → What's new…** shows it again. The notes and their pictures come with the editor, so nothing is fetched to show them.
 
 ## Updates itself
 
