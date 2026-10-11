@@ -28,6 +28,7 @@ On **Linux** (Steam through Proton, Flatpak and Snap Steam included) and on a **
 | **Story progress** | **Menu → Story progress…** lists every quest with its steps and how far your hero has got. Finish a quest, start one over, add one your hero hasn't met, pick the quest the game tracks, and set the minecart station your hero starts at |
 | **Play recorder** | **Menu → Play recorder…** writes down what the game saves while you play: items, stats, quest steps, minecart stations, doors, chests you open and the ground you explored. What it records puts more on the world map, and **Share this recording…** sends what it found, if you choose to. It only reads your saves |
 | **Launch game** | A button next to **Save to game** starts Minecraft Dungeons II for you |
+| **Suggest something** | **Menu → Suggest something…** is a place to leave an idea for the editor, or to say what it gets wrong. It opens a GitHub issue with what you wrote, for you to send, or copies it |
 | **Two looks** | **Menu → Look** switches between **Original**, the look it opens in, and **Liquid Glass**, with rounded glass panels and buttons. The editor remembers your choice |
 | **Advanced mode** | Every value in the save, for people who want it |
 

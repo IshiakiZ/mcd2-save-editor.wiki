@@ -123,6 +123,12 @@ What it records puts more on the world map: where a station, a cutscene or a che
 
 A button next to **Save to game** starts Minecraft Dungeons II, the Xbox app's copy or Steam's, whichever your saves belong to. With unsaved changes it asks first, since the editor can't save while the game runs.
 
+## Suggest something
+
+**Menu → Suggest something…** is where to leave an idea for the editor, or to say what it gets wrong. Write it in the box, then **Open a GitHub issue…**: your browser opens the editor's page on GitHub with what you wrote filled in, and you press the green button there to send it (you need a free GitHub account). **Copy** puts it on the clipboard instead, to paste anywhere else.
+
+A line about the editor goes with it, unless you untick it: its version, which kind of saves are open, the mode and the look. Nothing of your saves is in it, and the editor sends nothing itself.
+
 ## What's new
 
 The first time a new version opens, it shows what changed: the main things in a line each, with a picture where one says it better. That window waits for you to close it, so the news isn't missed. **Menu → What's new…** shows it again. The notes and their pictures come with the editor, so nothing is fetched to show them.

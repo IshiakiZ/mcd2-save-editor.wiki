@@ -39,6 +39,7 @@ The window is laid out like the game's inventory: your gear on the left, your in
 | Change how far you've got in the story | **MENU → Story progress…**: pick a quest, then **Finish it**, **Start it over** or **Add it**. **Where the hero starts** sets the minecart station your hero was last at |
 | Write down what the game saves while you play | **MENU → Play recorder…**: leave it open and play. It only reads your saves |
 | Start the game | **LAUNCH GAME**, next to **SAVE TO GAME** |
+| Tell the developer an idea, or what goes wrong | **MENU → Suggest something…**: write it, then **Open a GitHub issue…** or **Copy** |
 | See everything in the save | **Advanced** mode shows every value |
 
 ![The world map: the ground a hero has explored, its doors, and how far it has got](images/world-map.png)
