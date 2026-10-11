@@ -107,7 +107,7 @@ Four buttons change the quest you picked:
 - **Add it** lists a quest your hero hasn't met as available, the way the game lists a quest it has just opened.
 - **Track it** makes an active quest the one the game shows on screen.
 
-**Where the hero starts**, at the bottom, sets the minecart station the save says your hero was last at, and its area. A save keeps no other position for a hero. You can pick any station your hero has found, or the town's fountain.
+**Where the hero starts**, at the bottom, sets the minecart station the save says your hero was last at, and its area. A save keeps no other position for a hero, and the game starts your hero there the next time it loads it. You can pick any station your hero has found, or the town's fountain.
 
 Like every other change, these wait for **Save to game**, which backs up your saves first. What the editor can't do here is in [[Known limits]].
 
@@ -128,6 +128,8 @@ A button next to **Save to game** starts Minecraft Dungeons II, the Xbox app's c
 **Menu → Share and suggest → Suggest something…** is where to leave an idea for the editor, or to say what it gets wrong. Write it in the box, then **Open a GitHub issue…**: your browser opens the editor's page on GitHub with what you wrote filled in, and you press the green button there to send it (you need a free GitHub account). **Copy** puts it on the clipboard instead, to paste anywhere else.
 
 A line about the editor goes with it, unless you untick it: its version, which kind of saves are open, the mode and the look. Nothing of your saves is in it, and the editor sends nothing itself.
+
+![Suggest something: a box to write an idea in, and two ways to send it on](images/suggest.png)
 
 ## What's new
 

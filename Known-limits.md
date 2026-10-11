@@ -112,7 +112,7 @@ A recording holds every version of your hero save the game wrote while it ran, s
 - **Checked in the game** (1.1.2.0): with The Missing Note Blocks finished in the editor, the game loaded the hero and opened the four quests that follow by itself, Wading Rainy Plains as the active main quest and three more as available. It gave no item, XP or achievement for the finished quest, and the story played on from there.
 - **A recording teaches the editor what follows.** If you finish a quest in the game with the play recorder on, the recording shows what the game opened, and **Share item IDs…** tells it with the rest.
 - **What a step is about is the editor's reading.** E is a place to reach, K enemies to defeat, I something to interact with, read off the step's name and the names of the game's own goals. The game keeps the words in its own files.
-- **Where the hero starts** sets two things: the minecart station the save says the hero was last at, and the area it's in. A save keeps no other position.
+- **Where the hero starts** sets two things: the minecart station the save says the hero was last at, and the area it's in. A save keeps no other position. Checked in the game: a hero saved in Howling Woods and set to the Frozen Fortress was standing in Frozen Highlands when the game loaded it.
 
 ## Best for is a recommendation, not a measurement
 
