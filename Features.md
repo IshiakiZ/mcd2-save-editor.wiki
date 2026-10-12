@@ -110,9 +110,10 @@ Apart from those three buttons the window is a view, and nothing is changed.
 
 ![Story progress: a hero's quests and steps, with the buttons that change them](images/story-progress.png)
 
-Four buttons change the quest you picked:
+Five buttons change the quest you picked:
 
 - **Finish it** marks the quest and every one of its steps as done, the way a save holds a finished quest, and lists the quests that wait for it as available, the way the game does.
+- **Next step** moves it on by one step, the way the game does: it begins a quest that's available, and in an active one finishes the step it's on, so that the next step's turn comes. The last step finishes the quest.
 - **Start it over** makes it available again with every step unset.
 - **Add it** lists a quest your hero hasn't met as available, the way the game lists a quest it has just opened.
 - **Track it** makes an active quest the one the game shows on screen.
