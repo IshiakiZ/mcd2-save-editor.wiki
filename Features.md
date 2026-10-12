@@ -112,7 +112,7 @@ Apart from those three buttons the window is a view, and nothing is changed.
 
 Four buttons change the quest you picked:
 
-- **Finish it** marks the quest and every one of its steps as done, the way a save holds a finished quest.
+- **Finish it** marks the quest and every one of its steps as done, the way a save holds a finished quest, and lists the quests that wait for it as available, the way the game does.
 - **Start it over** makes it available again with every step unset.
 - **Add it** lists a quest your hero hasn't met as available, the way the game lists a quest it has just opened.
 - **Track it** makes an active quest the one the game shows on screen.
@@ -120,6 +120,8 @@ Four buttons change the quest you picked:
 **Finish all**, on a group's own line, finishes every quest of that group: the ones your hero is in the middle of, the ones it has only met and the ones it hasn't met. **Finish the whole game…**, at the bottom, does that for every quest the editor knows. Both say what they're about to do and ask first.
 
 A quest that reads **finish again** was finished without the number a save holds with some finished steps, which version 1.16.0 left out where it hadn't seen one. Finishing it once more gives the steps their numbers and changes nothing else, and Finish all takes such quests along.
+
+Nine quests can be done again in the game (a golem to rescue and eight boss fights). The window says so when you pick one: finished, it comes back on the game's map as a new side quest, and nothing in a save changes that.
 
 **Where the hero starts**, at the bottom, sets the minecart station the save says your hero was last at, and its area. A save keeps no other position for a hero, and the game starts your hero there the next time it loads it. You can pick any station your hero has found, or the town's fountain.
 
