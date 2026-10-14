@@ -106,7 +106,7 @@ Apart from those three buttons the window is a view, and nothing is changed.
 
 ## Story progress
 
-**Menu → World → Story progress…** lists every quest of your hero, group by group: the main story, each area's side quests, and the rest. For each one it shows how it stands (not open yet, available, active, finished), how many of its steps are done, and which quest the game tracks on screen. Pick a quest to see every step, with what the step is about where its name says so. Under your hero's own quests are the ones it hasn't met yet, which the editor knows from other players' saves.
+**Menu → World → Story progress…** lists every quest of your hero, group by group: the main story, each area's side quests, and the rest. For each one it shows how it stands (not open yet, available, active, finished), how many of its steps are done, and which quest the game tracks on screen. Every quest goes by the game's own name for it. Pick a quest to see every step, in the words the game shows for it on screen where the editor has them (Defeat the monsters, Open the gate), or else with what the step is about where its name says so. Under your hero's own quests are the ones it hasn't met yet, which the editor knows from other players' saves.
 
 ![Story progress: a hero's quests and steps, with the buttons that change them](images/story-progress.png)
 
