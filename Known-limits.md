@@ -122,6 +122,12 @@ A recording holds every version of your hero save the game wrote while it ran, s
 - **What a step is about is the editor's reading.** E is a place to reach, K enemies to defeat, I something to interact with, read off the step's name and the names of the game's own goals. The game keeps the words in its own files.
 - **Where the hero starts** sets two things: the minecart station the save says the hero was last at, and the area it's in. A save keeps no other position. Checked in the game: a hero saved in Howling Woods and set to the Frozen Fortress was standing in Frozen Highlands when the game loaded it.
 
+## Soul Storms: the game's timetable, as it was sent
+
+The Soul Storms window works out every storm from the game's own timetable: a storm every 40 minutes that lasts 20, in seven areas in turn, counted from the first moment of 2026 (UTC). A player read it out of the game's files ([issue 41](https://github.com/IshiakiZ/mcd2-save-editor/issues/41)), and the times it gives were checked in the game. The game gets that timetable from its servers, though, so the game's makers can change it without an update to the game. The editor keeps a copy and never fetches it, so if the game shows a storm somewhere the window doesn't, its copy is out of date: say so in an issue.
+
+The Sift's three areas go by the names the game's quest text gives them: Singer's Meadow, Humbler Huskland and Lullaby Hills (Meadow A1, Carapace A1 and Meadow A2 in a save). Each quest's own table names the area it belongs to, and the quests there say where they are.
+
 ## Best for is a recommendation, not a measurement
 
 Which effects an item can get is the game's rule: it rolls them from the pool of the item's slot (any weapon, any artifact, all gear) and from one pool for each archetype the item carries (a Greatbow is Fighter and Ranger gear). MetaBot lists every item's archetypes and every effect's pools, and players' lists bear it out: of the 342 effects the game rolled on the items in them, 338 are in the pool this predicts, and the other four are on items their owner had changed with the editor. All nine effects on the next drops in the developer's own game were in their item's pool too.

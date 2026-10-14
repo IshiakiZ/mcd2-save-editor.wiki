@@ -41,6 +41,7 @@ If you run the editor from its source (on Linux or a Mac, say), the server is `p
 - Apply presets and kits
 - List the story's quests, finish one, a group of them or all of them, start one over, add one or track one, and set the minecart station the hero starts at
 - Discover the whole map, and open the overworld's shortcuts and key gates
+- Say where and when the next Soul Storms are
 
 ## What keeps it safe
 

@@ -136,6 +136,14 @@ What it records puts more on the world map: where a station, a cutscene or a che
 
 **Share this recording…** shows what a recording found, as it can be sent on: no date, no time of day, nothing of where your saves are. It opens a GitHub issue with it or copies it, if you choose to. The recording itself, which holds your whole hero save, stays where it is. See [[Teach the editor]].
 
+## Soul Storms
+
+**Menu → World → Soul Storms…** (or the button on Advanced mode's Help page) shows the Soul Storm that's on now and how long it has left, or the next one if none is, and below it each area's next storm: where, when it starts and ends on your PC's clock, and how long until then. It keeps itself up to date while it's open, and it needs no save.
+
+![Soul Storms: the storm on now, and the next one in each area](images/soul-storms.png)
+
+The times come from the game's own timetable, which a player read out of the game's files and sent ([issue 41](https://github.com/IshiakiZ/mcd2-save-editor/issues/41)): a storm every 40 minutes that lasts 20, going round seven areas in a fixed order (Howling Woods, Singer's Meadow, Rainy Plains, Humbler Huskland, Lullaby Hills, Frozen Highlands, Honeycomb Fields). The editor keeps a copy and fetches nothing. See [[Known limits]] for what that means if the game changes it.
+
 ## Launch game
 
 A button next to **Save to game** starts Minecraft Dungeons II, the Xbox app's copy or Steam's, whichever your saves belong to. With unsaved changes it asks first, since the editor can't save while the game runs.
