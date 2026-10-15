@@ -54,16 +54,16 @@ Four names were settled in the game itself: the enchantments a save calls Blowba
 
 ## Effects and enchantments: only the ones seen in a save
 
-The game keeps its list of effects in its encrypted files, so the editor learns how each one is saved from real saves: 60 gear effects and 28 enchantments so far, plus whatever is on your own items.
+The game keeps its list of effects in its encrypted files, so the editor learns how each one is saved from real saves: 60 gear effects and 30 enchantments so far, plus whatever is on your own items.
 
 The enchantments, by tier:
 
 - every tier: Ancient Alchemy
 - tiers I and III: Healing Smite, Piercing and Health Synergy
 - tiers II and III: Ender Quiver and Somersault
-- tier III: Chain Reaction, Thundering, Fire Aspect, Poison Fog, Gravity Pulse, Springload, Swirling, Barrier Brew, Artifact Amplifier, Cow Stampede, Crash Landing, Dynamo, Ender Mines, Lightning Surge, Power Amplifier, Ricochet, Shockwave, Soul Blast, Tempo Theft, Bottomless Brew, Critical Quiver and Buddy Brew
+- tier III: Chain Reaction, Thundering, Fire Aspect, Poison Fog, Gravity Pulse, Springload, Swirling, Barrier Brew, Artifact Amplifier, Cow Stampede, Crash Landing, Dynamo, Ender Mines, Lightning Surge, Power Amplifier, Ricochet, Shockwave, Soul Blast, Tempo Theft, Bottomless Brew, Critical Quiver, Buddy Brew, Frost Crescent and Tumbleshot
 
-The editor knows what the game calls all 60 effects, and the game's own numbers for them are published (MetaBot's table), so it also offers the tiers nobody has sent yet (2 of the 180 by now); it marks those as not seen and asks before adding one.
+The editor knows what the game calls all 60 effects, and the game's own numbers for them are published (MetaBot's table), so it also offers the one tier nobody has sent yet (Prickly I, the last of the 180); it marks it as not seen and asks before adding it.
 
 An enchantment's saved strength isn't the number the game shows, so each tier of each enchantment has to be seen once: enchant one item with it in the game and the editor can put it on any other, and **Share item IDs…** sends it on for everyone. For some enchantments even that number isn't fixed: two players' saves hold Power Amplifier at tier III with two different numbers, and the editor writes the first it saw. Thundering at tier III has been saved with two numbers as well, 0.264703 and 0.5; there the editor writes 0.5, which is also the game's published number for the tier.
 
@@ -79,7 +79,7 @@ The tick box puts on the mark and nothing else, so add the extra effect yourself
 
 ## The world is learned from saves too
 
-The game's quests, doors, minecart stations and regions are in its encrypted files, so the editor keeps a list of the world the way it keeps one of items: from saves. It started with what the developer's own hero had seen, early in the story. Players' lists have since taken it to 44 quests with their 926 steps, 249 doors, 27 minecart stations and 25 regions.
+The game's quests, doors, minecart stations and regions are in its encrypted files, so the editor keeps a list of the world the way it keeps one of items: from saves. It started with what the developer's own hero had seen, early in the story. Players' lists have since taken it to 44 quests with their 926 steps, 251 doors, 27 minecart stations and 26 regions.
 
 A hero that has been somewhere else shows more, so **Share item IDs…** adds, under the items, what your saves show of the world that the list doesn't have: each new quest with its steps and how they stand, each new door with its place, new minecart stations, regions (with the save's picture of the fog over one that's new, so the editor can work out how it lies), cutscenes, areas, achievements and puzzle pieces such as a cleared roadblock. If you've made play recordings it adds where they saw chests opened and where stations and cutscenes turned up.
 
@@ -106,7 +106,7 @@ A recording holds every version of your hero save the game wrote while it ran, s
 **Menu → World → Story progress…** changes whole quests, the **Every minecart station** preset adds stations, and in the World map window **Discover the whole map** lifts the fog, **Open the shortcuts** moves the rocks that block a way round and **Open the key gates** opens the gates a key opens. All of them write only what a save has been seen to hold.
 
 - **A finished quest has every step done.** That holds for all 26 finished quests in the saves the editor has been shown, from five heroes, so that is what **Finish it** writes. Some finished steps carry a number: a step to interact with something carries 1 (153 of the 155 in those saves, and the two that don't never do), and a step to defeat enemies carries how many. The editor writes the 1, and a defeat step's number: saves had shown eighteen of the thirty-two, and the other fourteen came with the game's own quest tables (see below), which give the same eighteen.
-- **The whole map is the map the editor knows.** **Discover the whole map** clears every region a save has shown, 25 so far, each where and as big as players' saves have it. A region nobody's save has shown yet stays as it is, and so do doors, minecart stations and chests: the button lifts fog and finds nothing.
+- **The whole map is the map the editor knows.** **Discover the whole map** clears every region a save has shown, 26 so far, each where and as big as players' saves have it. A region nobody's save has shown yet stays as it is, and so do doors, minecart stations and chests: the button lifts fog and finds nothing.
 - **A quest moves on one step at a time, by the game's own order.** A save lists a quest's steps flat. Which follows which is in the game's quest tables: some steps are groups, whose members come one after the other, all at once, or as a choice. **Next step** goes by that, and by rules that were checked against play recordings: replayed from the earlier of two saves, the editor comes to the later one all 126 times the game itself began a quest, moved one on or finished one. One quest has a choice between steps, and no save has shown one under way: there Next step changes nothing and says so, and **Finish it** finishes the quest whole.
 - **What the game gives for a quest isn't added.** Items, XP and achievements are the game's to give, when it finishes a quest itself.
 - **The game opens what follows.** When the game finishes a quest it lists the quests that open next: the ones that wait for it. The developer's play recordings caught that six times, and **Finish it** lists the same ones: replayed against the recordings, the editor's result is the game's own. For the other quests it goes by the game's own quest tables, which name the quest each one waits for and agree with all six. A quest that starts out unavailable (the merchant's) is left to the game, which opens it some other way.

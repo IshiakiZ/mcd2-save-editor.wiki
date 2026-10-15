@@ -54,7 +54,7 @@ Everything it does is in [[Features]], and what it can't do yet, and why, is in 
 
 **Using the editor:** [[Getting started]] · [[Features]] · [[Effects and Best for]] · [[Presets and kits]] · [[Connect an AI assistant]] · [[Linux and Mac]] · [[Running from source]]
 
-**Help:** [[Troubleshooting]] · [[Safety and privacy]] · [[Known limits]] · [[Teach the editor]] · [[How saves are stored]]
+**Help:** [[Troubleshooting]] · [[Safety and privacy]] · [[Known limits]] · [[Teach the editor]] · [[How saves are stored]] · [[Credits]]
 
 ## More in the README
 

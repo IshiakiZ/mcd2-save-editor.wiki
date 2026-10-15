@@ -98,7 +98,7 @@ Beside it is how far the hero has got: the story quests, every quest and its ste
 
 ![The world map: the ground a hero has explored, its doors, and how far it has got](images/world-map.png)
 
-**Discover the whole map** lifts the fog of the whole map: every square of every region your save has a picture for, and every region the editor knows that your hero hasn't been to, 25 regions in all. It asks first, and it finds nothing for you: doors, minecart stations and chests stay as they are. One thing to know before you press it: the play recorder tells where a chest was opened by the fog that lifts as you explore, so on a hero with the whole map discovered it can only tell the area.
+**Discover the whole map** lifts the fog of the whole map: every square of every region your save has a picture for, and every region the editor knows that your hero hasn't been to, 26 regions in all. It asks first, and it finds nothing for you: doors, minecart stations and chests stay as they are. One thing to know before you press it: the play recorder tells where a chest was opened by the fog that lifts as you explore, so on a hero with the whole map discovered it can only tell the area.
 
 **Open the shortcuts** marks the rocks that block a way round, and a bridge, as moved: the ones the game moves once you've come round to their far side. **Open the key gates** opens the gates that a key opens, and with each gate marks its lock as having its key and the key as taken, the way a save holds them once you've opened one by playing. Both ask first, and both keep to the overworld: what's inside a dungeon is left alone. The list beside the map says how many of each are open.
 

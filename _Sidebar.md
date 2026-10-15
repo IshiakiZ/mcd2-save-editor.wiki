@@ -15,6 +15,7 @@
 - [[Known limits]]
 - [[Teach the editor]]
 - [[How saves are stored]]
+- [[Credits]]
 
 **Elsewhere**
 - [Download](https://github.com/IshiakiZ/mcd2-save-editor/releases/latest)
